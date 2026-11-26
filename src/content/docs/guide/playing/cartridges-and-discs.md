@@ -58,6 +58,9 @@ fix.
 Disc-based systems take a disc into a tray or a slot. Open the lid or eject the tray,
 place the disc in, close it, and power on.
 
+A disc game can also spawn in the case it was sold in, with its discs and manual inside.
+See [game cases](/guide/playing/game-cases/).
+
 ### Swapping discs mid-game
 
 Multi-disc games work the way they did. On cores that support disc control you can take

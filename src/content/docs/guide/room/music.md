@@ -38,6 +38,32 @@ design. On a record the picture is cropped to its middle square for the round la
 A cassette or record whose album has no art at all wears a RetroXR label with the album's
 name on it. A mod's cassette shell wears the album's pictures on its own labels.
 
+### Case art
+
+A row in **`SPAWN`** → **CDs** has a **case button** just left of the name. Click it and
+the album spawns in a jewel case with its disc on the hub. The case's paper is your own
+pictures, found by name the same way as label art:
+
+| Album | Front | Back | Spine |
+| --- | --- | --- | --- |
+| A folder | `cover`, `folder`, `front` or `album` inside it | `back` inside it | `spine` inside it |
+| A single file or playlist | `Name.png` beside it | `Name back.png` beside it | `Name spine.png` beside it |
+
+The front is the same picture the disc's own face uses. A few shapes are read as more than
+one panel:
+
+- **A front picture wider than it is tall** is the whole wrap in one image, laid out back,
+  spine, front, the way a full insert is scanned.
+- **A back picture much wider than it is tall** (about 5:4 or more) is the whole tray card.
+  When there is no spine picture, the spine is cut from its left edge.
+
+Whatever is missing gets RetroXR's own paper, with the album's name on the front and
+running down the spine, so a case with no pictures at all still reads as that album.
+The pictures are read when the case appears, so one you add afterwards shows on the next
+case you spawn.
+
+The case opens, latches and saves like a game's. See [game cases](/guide/playing/game-cases/).
+
 ### Side A and side B
 
 Cassettes and records have **two sides**. To say where side B starts, put a

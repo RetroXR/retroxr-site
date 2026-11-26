@@ -38,6 +38,27 @@ Two things are recognized: a folder containing a `VIDEO_TS/` directory, or a sta
 
 Inserting a disc never starts playback on its own. You press play, like you would have.
 
+## The case
+
+A row in **`SPAWN`** → **DVDs** also has a **case button** just left of the name. It
+spawns the DVD in a black keep case with the disc on the hub. The paper is your own
+pictures, found by name:
+
+| DVD | Front | Back | Spine |
+| --- | --- | --- | --- |
+| A folder | `cover`, `folder`, `front` or `album` inside it | `back` inside it | `spine` inside it |
+| An `.iso` or `.img` file | `Name.png` beside it | `Name back.png` beside it | `Name spine.png` beside it |
+
+`.png`, `.jpg`, `.jpeg` and `.webp` all work. **A front picture wider than it is tall is
+the whole sleeve**, laid out back, spine, front, which is how DVD covers are usually
+scanned, so one image covers the entire case.
+
+Whatever is missing gets RetroXR's own paper with the title on the front and spine. The
+pictures are read when the case appears, so one you add later shows on the next case. The
+disc itself still has a plain face.
+
+The case opens, latches and saves like a game's. See [game cases](/guide/playing/game-cases/).
+
 ![The DVD player stand-in: a black deck with a disc slot and on-unit buttons: play, pause, stop, language, subtitles, menu, rewind and fast-forward, chapter skip, eject, and a direction cluster for disc menus.](../../../../assets/screenshots/obj_dvd.png)
 
 ## The buttons on the deck
