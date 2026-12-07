@@ -1,0 +1,122 @@
+---
+title: Sega Pico
+description: Sega's 1993 learning console in RetroXR, and how its Storyware books work. You turn the pages by hand and the game follows the page you are on.
+---
+
+import { Aside } from '@astrojs/starlight/components';
+
+The Sega Pico is Sega's 1993 learning console for young children. It is a folding case
+with a drawing pad, a pen on a cord and a few big buttons. Its games are **Storyware**:
+cartridges bound into picture books. The page the book is open at is part of the game's
+input, so in RetroXR you turn the pages by hand.
+
+Games come from the `roms/sega_pico` folder of your library and run on
+**genesis_plus_gx**.
+
+The console here is a **primitive**: plain shapes built to the real machine's measurements,
+until a modeled shell replaces it. Everything on it works.
+
+## The console
+
+- **The pad** is the drawing surface. Touch it with the **pen** or a fingertip, and the
+  game sees the pen pressing at that point.
+- **The pen** is wired to the console by its cord and lies in the channel on the right.
+  Pick it up and poke the pad or the buttons with its tip.
+- **The red button** and the **four colored direction keys** are on the left of the base.
+- **The lid** stands at the back, and the Storyware cartridge goes into the slot on its face.
+  Take the lid by its top edge to fold it down over the base. Let go and it falls whichever
+  way it leans: shut if it is past halfway, otherwise back open. Anything plugged into the lid
+  moves with it.
+- **Power** is the Mega Drive 2's AC adapter (MK-2103) at DC IN, and the picture comes out of
+  the Mega Drive 2's 9-pin A/V OUT on the right side. See [plugging in](/guide/playing/plugging-in/)
+  and [power](/guide/room/power/).
+
+## Turning pages
+
+A Storyware book has a cover and five more pages that turn, with a last page stuck down to
+the tray. Each page has an **index tab** on its right edge, and the tabs step down the
+edge one page at a time, as they do on the real books.
+
+To turn a page, **grab its tab and turn it over to the left**. To turn it back, grab the
+same tab and bring it back to the right.
+
+- **Only the top page of either pile moves.** You cannot pull a page out from the middle of
+  the book. The next page to turn needs every page above it turned first, and a turned page
+  comes back only when nothing lies on top of it.
+- **Let go part way and the page falls** to whichever side it is nearer. A page left
+  standing upright does not count as turned until it lands on the left.
+
+### How the page is set
+
+The real Pico has **six sensors** under the book. Each page you turn uncovers one more of
+them, and the game reads the page from how many are uncovered. RetroXR works the same way:
+**the page is the number of pages turned**, from 0 (the book shut, on its cover) to 6 (the
+last spread).
+
+| Pages turned | What the game sees |
+| --- | --- |
+| None | The cover (page 0) |
+| The cover | The first spread (page 1) |
+| The cover and one page | The second spread (page 2) |
+| … | … |
+| All six | The last spread (page 6) |
+
+When the count changes, RetroXR passes it to genesis_plus_gx **one page at a time**, one step
+per frame, so the game is walked through every page in between rather than jumping. If you
+turn three pages quickly, the game sees three turns.
+
+The book and the game start in step and stay in step:
+
+- **Powering on** starts the game at the cover, as the real machine does, and then reads the
+  book. If the book is already open, the game is walked forward to the page you are on.
+- **Taking the cartridge out** sets the page back to the cover.
+
+<Aside type="tip" title="If a game seems stuck">
+	Many Storyware games wait on a particular page before the next activity starts. If
+	nothing is happening, turn to the page the game is asking for. A page standing halfway
+	does not count, so let it fall flat.
+</Aside>
+
+## Page pictures
+
+The pages show **pictures** if you have them, and stay plain white if you do not.
+RetroXR uses the same files as PicoDrive's Storyware support. Each file is a PNG named
+for the page:
+
+| File | What it is |
+| --- | --- |
+| `<name>_0.png` | The cover |
+| `<name>_1.png` to `<name>_6.png` | The spreads, twice as wide as they are tall |
+
+Each spread is the two pages you see with the book open at that page. **The left half** is
+printed on the back of the page you just turned, and **the right half** on the front of
+the next one.
+
+RetroXR looks for them in two places:
+
+1. **Beside the ROM, named after it.** For `roms/sega_pico/Sonic Gameworld.md` that is
+   `Sonic Gameworld_0.png`, `Sonic Gameworld_1.png` and so on. Upper or lower case does not
+   matter.
+2. **PicoDrive's older layout:** a folder beside your ROMs, or one folder down, with pictures
+   named for the **title in the ROM's header** rather than the file name. The longest picture
+   name the title begins with is used. If a header title does not match, add a line to an
+   `alias.txt` in that folder:
+
+   ```text
+   HEADER TITLE = picture name
+   ```
+
+   Lines starting with `#` are ignored.
+
+The pictures load in the background when the cartridge goes in, so the pages can be blank for
+a moment on a large set.
+
+If the [scraper](/guide/connecting/box-art/) found box art for the game, that stays on the
+cover and `_0.png` is not used. It only fills in a cover the scraper has no art for.
+
+## Cartridges without modeled pages
+
+A cartridge with modeled pages turns those. A plain box cartridge, which is what most
+games get until their own model exists, gets **seven card pages built onto its face** the
+first time it is seated. The cover and five pages turn and the last is stuck down, just as
+on a modeled book. The label moves with the cover when you turn it.

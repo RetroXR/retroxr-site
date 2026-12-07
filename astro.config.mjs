@@ -104,6 +104,7 @@ export default defineConfig({
 							],
 						},
 						'guide/platforms/sega-genesis',
+						'guide/platforms/sega-pico',
 						'guide/platforms/sega-saturn',
 						'guide/platforms/dreamcast',
 						{
