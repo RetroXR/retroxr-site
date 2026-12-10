@@ -8,6 +8,7 @@ sidebar:
 import { Steps, Aside } from '@astrojs/starlight/components';
 import { Image } from 'astro:assets';
 import Turntable from '../../../../components/Turntable.astro';
+import ModelFrom from '../../../../components/ModelFrom.astro';
 import consolePoster from '../../../../assets/ps1/console_poster.png';
 import controllerPoster from '../../../../assets/ps1/controller_poster.png';
 import dualshockPoster from '../../../../assets/ps1/dualshock_poster.png';
@@ -60,14 +61,16 @@ down directly. Otherwise copy them in the usual way, as described in
 <Turntable
 	src="/video/ps1/memory_card.mp4"
 	poster={cardPoster}
-	alt="A PlayStation memory card model rotating, showing the label reading MEMORY CARD 1 and the connector edge."
+	alt="A PlayStation memory card rotating: a light gray card with MEMORY CARD molded above a blank label, and the slotted window of its insertion end."
 	caption="A memory card. Slot it into the console's card port; your saves live on it, not in a folder."
+	pack="PlayStation"
 />
 
-<Image src={cardAnnotated} alt="A PlayStation memory card with two parts circled: the connector edge marked 1, and the printed label reading MEMORY CARD 1 marked 2." />
+<Image src={cardAnnotated} alt="A PlayStation memory card seen from its insertion end, with two parts boxed: the window of three bays where the contacts are, marked 1, and the label recess, marked 2." />
+<ModelFrom pack="PlayStation" />
 
-**① The connector edge** goes into the console's card slot. **② The label** names the
-card, which is how you tell two of them apart on a shelf.
+**① The connector edge** goes into the console's card slot first. **② The label** carries
+the card's name, which is how you tell two of them apart on a shelf.
 
 ### Using one
 

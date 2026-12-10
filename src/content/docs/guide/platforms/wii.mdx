@@ -9,7 +9,7 @@ import { Steps, Aside } from '@astrojs/starlight/components';
 import Turntable from '../../../../components/Turntable.astro';
 import ModelFrom from '../../../../components/ModelFrom.astro';
 import consoleDetailedPoster from '../../../../assets/wii/console_detailed_poster.png';
-import wiimotePoster from '../../../../assets/wii/wiimote_poster.png';
+import wiimoteDetailedPoster from '../../../../assets/wii/wiimote_detailed_poster.png';
 import motionPlusPoster from '../../../../assets/wii/motion_plus_poster.png';
 import nunchukPoster from '../../../../assets/wii/nunchuk_poster.png';
 import sensorBarPoster from '../../../../assets/wii/sensor_bar_poster.png';
@@ -60,7 +60,8 @@ do all of it.
 	src="/video/wii/sync_cover.mp4"
 	poster={syncCoverPoster}
 	alt="The underside of the Wii Remote. The battery cover swings open on its hinge, and the SYNC button appears in the compartment beneath it once the cover is far enough open."
-	caption="The battery cover opening. SYNC does not exist until the cover passes about 45°. The button here is tinted green so it reads against the white shell."
+	caption="The battery cover opening. SYNC does not exist until the cover passes about 45°; then the red SYNC button is there in the battery bay."
+	pack="Wii"
 />
 
 **The cover is the trigger. The button is your finger.**
@@ -99,6 +100,7 @@ The four blue LEDs along the remote's face say which slot it claimed. Player one
 leftmost, exactly as on the real console.
 
 <Image src={playerLeds} alt="Four views of the Wii Remote's LED strip, one per player: the lit blue LED steps from the first position to the fourth." />
+<ModelFrom pack="Wii" />
 
 They have three states, and the middle one is deliberate:
 
@@ -158,10 +160,11 @@ It is not a controller and nobody holds it, so it is offered on the Wii's card i
 ## The Wiimote
 
 <Turntable
-	src="/video/wii/wiimote.mp4"
-	poster={wiimotePoster}
+	src="/video/wii/wiimote_detailed.mp4"
+	poster={wiimoteDetailedPoster}
 	alt="The remodeled Wii Remote rotating, showing the D-pad, A button, the 1 and 2 buttons, the player LEDs, the minus, Home and plus row, and the expansion port on its base."
 	caption="The Wii Remote. The expansion port on its base is what MotionPlus and the Nunchuk plug into."
+	pack="Wii"
 />
 
 Pick it up and swing it. Pointing works off the sensor bar you placed, so if the pointer is

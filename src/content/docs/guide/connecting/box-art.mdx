@@ -50,22 +50,25 @@ above USA if you would rather have European boxes than North American ones.
 
 ## Scraping a game
 
-Open **Spawn** → **Games**, pick a system, and find the game in the list. Each row
-carries its own controls on the right.
+Open **Spawn** → **Games**, pick a system, and press the game's **name** under its tile.
+That opens the game's own page, with everything there is to do with it.
 
-<Image src={scrapeRom} alt="A row in the Games list for 3-D WorldRunner, with circles around two icons on the right: a database-and-magnifier icon for scraping, and an open-book icon for reading the manual." />
+<Image src={scrapeRom} alt="The page for Donkey Kong Country: its file name and flag, a green Spawn the cartridge button, and buttons for About this game, Saves and achievements, Spawn the manual, Choose shell and color, Scrape again and Delete this copy. Scrape again is boxed and marked 1, and Spawn the manual is boxed and marked 2." />
 
-**① The database-and-magnifier icon starts a scrape** for that one game. RetroXR hashes
-the ROM, sends it to ScreenScraper, and fills in whatever comes back.
+**① Fetch artwork and details** sends that one game to ScreenScraper. RetroXR hashes the
+ROM, looks it up, and fills in whatever comes back. Once a game has been scraped the button
+reads **Scrape again**, and while it waits its turn, **Waiting to be scraped**. A game that has never been scraped also shows a scrape button on its tile, so you
+can start one without opening the page.
 
-**② The open-book icon appears once a manual has been found**, and spawns it as a book
-you can hold.
+**② Spawn the manual** appears once a manual has been found, and spawns it as a book you can
+hold.
 
-The other two icons on the row are the gamepad, which spawns the cartridge and starts it,
-and the list, which reaches that game's saves.
+The other buttons spawn the cartridge, show the game's details, reach its saves and
+achievements, pick its [shell and color](/guide/playing/cartridges-and-discs/#shells-colors-and-regions),
+and delete the copy on the device.
 
-A scrape's result is **accepted automatically**. It is written straight in,
-with no confirmation to dismiss for every game.
+A scrape's result is **accepted automatically** and written straight in. To look over each
+one before it is saved, turn on **Approve scrapes before saving** in **Options** → **Scraper**.
 
 ### Scraping a whole system
 

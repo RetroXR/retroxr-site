@@ -4,6 +4,10 @@ description: The Dreamcast and its Visual Memory Unit, with saves on a VMU you p
 ---
 
 import { Aside, Steps } from '@astrojs/starlight/components';
+import Turntable from '../../../../components/Turntable.astro';
+import dcPoster from '../../../../assets/dreamcast/dreamcast_poster.png';
+import dcPadPoster from '../../../../assets/dreamcast/dreamcast_controller_poster.png';
+import vmuPoster from '../../../../assets/dreamcast/vmu_poster.png';
 
 The Dreamcast plays discs from `roms/dreamcast/` on **Flycast**: `.chd`, `.cdi`, `.gdi` or `.cue`, or
 an `.m3u` for a multi-disc game. It wears a modeled shell.
@@ -12,6 +16,22 @@ Its spawn card offers the console's own accessories: the **Visual Memory Unit**,
 Pack**, the **Microphone**, and Sega's **Stereo AV Cable**, which is the only lead that fits
 the Dreamcast's AV OUT.
 
+<Turntable
+	src="/video/dreamcast/dreamcast.mp4"
+	poster={dcPoster}
+	alt="The Dreamcast rotating: a squat white console with the round disc lid on top, its OPEN button and power button, and four controller ports across the front."
+	caption="The Dreamcast. The lid on top opens for the disc; the four pads plug in across the front."
+	pack="Dreamcast"
+/>
+
+<Turntable
+	src="/video/dreamcast/dreamcast_controller.mp4"
+	poster={dcPadPoster}
+	alt="The Dreamcast controller rotating: a white pad with an analog stick, a D-pad and the colored A, B, X and Y buttons, the window for a VMU's screen in its middle, and the cable leaving the bottom."
+	caption="The Dreamcast controller. A VMU slots into the top, and its screen shows through the window in the middle."
+	pack="Dreamcast"
+/>
+
 ## The BIOS is optional
 
 Flycast boots games without a Dreamcast BIOS. With one (`dc/dc_boot.bin` in the system
@@ -19,6 +39,14 @@ folder), you get the console's own startup swirl and its system menu. See
 [BIOS files](/guide/cores/bios/).
 
 ## The VMU
+
+<Turntable
+	src="/video/dreamcast/vmu.mp4"
+	poster={vmuPoster}
+	alt="The Visual Memory Unit rotating: a small white unit with a monochrome screen, a D-pad, the A and B buttons, and SLEEP and MODE above them."
+	caption="The Visual Memory Unit: a memory card with a screen, a D-pad and buttons of its own."
+	pack="Dreamcast"
+/>
 
 The Dreamcast saved to a **Visual Memory Unit**: a memory card with a screen and buttons,
 plugged into the top of the controller. In RetroXR it is a real object, the same as a [PlayStation memory card](/guide/platforms/playstation/).

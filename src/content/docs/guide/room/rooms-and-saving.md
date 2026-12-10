@@ -31,19 +31,6 @@ The **Room** page's room and slot cards show pictures of each room.
 Rooms have working props: light switches, a pull-cord lamp, a ceiling fan, blinds, string
 lights, and a bin for things you are finished with.
 
-:::note[Every room is a placeholder]
-All of these are stand-ins. They are somewhere to put your hardware, not finished
-environments, and the room you actually want to play in has not been built yet.
-
-**If you model, this is where help would go furthest.** Rooms are a bigger, more visible
-win than any single console shell, and there is no existing art to match. The one rule is
-that everything must be free of trademarked text and images, and licensed so the project
-can ship it.
-
-Say hello on [Discord](https://discord.gg/pgUkRhafca) or open an issue on
-[GitHub](https://github.com/RetroXR/RetroXR/issues).
-:::
-
 ## Saving a layout
 
 Wiring a console to a TV, plugging in a controller and setting it all out takes a few
