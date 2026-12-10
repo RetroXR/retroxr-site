@@ -28,9 +28,10 @@ Two things are recognized: a folder containing a `VIDEO_TS/` directory, or a sta
 
 ## Playing one
 
-1. Open the menu, go to **`SPAWN`** → **DVDs**, and click a title. A **disc** spawns
+1. Open the menu, go to **Spawn** → **Media** → **DVDs**, and click a title. A **disc** spawns
    carrying that image, the same way a cartridge carries a ROM.
-2. From the **Objects** tab, spawn a **DVD Player** and a **TV**.
+2. From **Spawn** → **Room**, spawn a **DVD Player** from **Electronics** and a **TV** from
+   **TVs**.
 3. Run the player's A/V lead into the TV, the same cable the consoles use. See
    [plugging things in](/guide/playing/plugging-in/).
 4. Put the disc into the player's slot.
@@ -40,7 +41,7 @@ Inserting a disc never starts playback on its own. You press play, like you woul
 
 ## The case
 
-A row in **`SPAWN`** → **DVDs** also has a **case button** just left of the name. It
+A row in **Spawn** → **Media** → **DVDs** also has a **case button** just left of the name. It
 spawns the DVD in a black keep case with the disc on the hub. The paper is your own
 pictures, found by name:
 
@@ -59,7 +60,7 @@ disc itself still has a plain face.
 
 The case opens, latches and saves like a game's. See [game cases](/guide/playing/game-cases/).
 
-![The DVD player stand-in: a black deck with a disc slot and on-unit buttons: play, pause, stop, language, subtitles, menu, rewind and fast-forward, chapter skip, eject, and a direction cluster for disc menus.](../../../../assets/screenshots/obj_dvd.png)
+![The RETRO XR DVD player: a black deck with a disc tray, a display window, transport buttons and a menu navigation cluster on its front panel.](../../../../assets/screenshots/obj_dvd.png)
 
 ## The buttons on the deck
 
@@ -78,7 +79,7 @@ audio and subtitle tracks by name, rather than cycling blindly through them.
 
 ## From across the room
 
-You do not have to walk over to the deck. Spawn a **TV Remote** from the **Objects** tab,
+You do not have to walk over to the deck. Spawn a **TV Remote** from **Spawn** → **Room** → **Electronics**,
 point it at the player, and the same controls appear above it, including the disc-menu
 cluster. See [the TV remote](/guide/room/tv-remote/).
 

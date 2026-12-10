@@ -1,0 +1,93 @@
+---
+title: Komga
+description: Read comics, manga, PDFs and EPUBs from your own Komga server, streamed page by page onto books you hold.
+sidebar:
+  order: 3
+---
+
+import { Steps, Aside } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
+import komgaOptions from '../../../../../assets/connectors/menu_options_komga.png';
+
+[Komga](https://komga.org) is a self-hosted media server for comics, manga and books.
+Connected, its libraries appear on the **Books** tab beside the files on the device, and a
+book you pick drops into your hand like any other.
+
+## Connecting
+
+<Steps>
+
+1. **In Komga, open your account page → API Keys** and create a key. Copy it.
+
+2. **In RetroXR**, open **Options** → **Connectors** → **Komga** and turn on **Enable Komga library**.
+
+3. **Type the Server URL and paste the key into API Key.**
+
+4. **Press Test connection.** It reports how many libraries the key can see.
+
+   <Image src={komgaOptions} alt="The Komga tab under Options, Connectors: the Enable Komga library switch, Server URL, Sign in with set to API Key, the API Key field, the hint about where to make a key, and Download budget set to 5 GB." />
+
+</Steps>
+
+### Signing in with a password instead
+
+Set **Sign in with** to **Username + password**, fill both in and press **Sign in**.
+RetroXR creates a new API key named **RetroXR** on your account, keeps that and forgets the
+password. You can revoke the key in Komga whenever you like.
+
+<Aside type="caution" title="Account roles">
+	The Komga account RetroXR signs in as needs the **file download** and **page streaming**
+	roles. Check them on the user in Komga's server settings.
+</Aside>
+
+## Browsing
+
+Open **Spawn** → **Media** → **Books** and pick the **Komga** chip. It goes libraries, then series,
+then books. A series shows its metadata title when it has one, and its folder name
+otherwise.
+
+- **Search Komga…** searches the whole server.
+- **Filter series…** and **Filter books…** narrow the page you are on.
+- Every level can show as tiles with covers or as a list.
+
+Reading direction follows the series' own setting in Komga, so a series set to right to left
+reads that way.
+
+<Aside type="tip" title="Books Komga has not analyzed yet">
+	Komga has to analyze a book before RetroXR can show it. If a series says some books are
+	not shown, run **Analyze** on the library in Komga, then reload the page in RetroXR.
+</Aside>
+
+## What it can open
+
+| Format | How it opens |
+| --- | --- |
+| **CBZ** and other comic archives | Streamed page by page |
+| **PDF** | Streamed page by page, with Komga turning each page into an image |
+| **EPUB** | Downloaded first, then opened |
+
+Pages you have read stay in a cache on the device, so going back to them is instant.
+
+### Keeping a copy
+
+A book that streams has a download button: **Keep a copy on this device**. CBZ and PDF books
+can be kept. A comic stored as a RAR or 7z archive streams but cannot be kept, so it has no
+download button. Kept books count against **Download budget (GB)** (5 GB to start), and the
+ones you opened least recently go first when it is full.
+
+## Known limits
+
+- **Reading progress stays on the headset.** Pages you read are not marked as read on the
+  Komga server.
+- **No QR pairing.** Paste a key or sign in with a password.
+- **An HTTP address works, with a warning**, since the key, and any password you sign in
+  with, are sent unencrypted.
+
+## If it will not connect
+
+| Message | What to do |
+| --- | --- |
+| *the API key was refused* | Make a new key on your Komga account page |
+| *the server redirected* | Use the address Komga really answers on, with the right `http` or `https` |
+| *Komga refused the username or password* | Check them, or paste an API key instead |
+| *Komga signed in but gave no API key* | Make a key on your account page and paste it |

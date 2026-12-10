@@ -7,7 +7,8 @@ sidebar:
 
 import { Steps, Aside } from '@astrojs/starlight/components';
 import Turntable from '../../../../components/Turntable.astro';
-import consolePoster from '../../../../assets/wii/console_poster.png';
+import ModelFrom from '../../../../components/ModelFrom.astro';
+import consoleDetailedPoster from '../../../../assets/wii/console_detailed_poster.png';
 import wiimotePoster from '../../../../assets/wii/wiimote_poster.png';
 import motionPlusPoster from '../../../../assets/wii/motion_plus_poster.png';
 import nunchukPoster from '../../../../assets/wii/nunchuk_poster.png';
@@ -25,19 +26,20 @@ the television, a remote to pair, and a dongle to clip on the end of it. RetroXR
 do all of it.
 
 <Turntable
-	src="/video/wii/console.mp4"
-	poster={consolePoster}
-	alt="The Wii console model rotating, showing the disc slot on the front."
-	caption="The Wii console. Unlike its remote and Nunchuk it is still a clean procedural stand-in rather than a detailed replica."
+	src="/video/wii/console_detailed.mp4"
+	poster={consoleDetailedPoster}
+	alt="The Wii console model lying flat and rotating, showing the disc slot on the front and the ports and vents on the back."
+	caption="The Wii console, lying flat: the disc slot along the front, the ports and vents across the back."
+	pack="Wii"
 />
 
 ## Setting one up
 
 <Steps>
 
-1. **Spawn a Wii** from `SPAWN` → Systems, and a **TV**.
+1. **Spawn a Wii** from **Spawn** → **Systems**, and a **TV** from **Spawn** → **Room** → **TVs**.
 
-2. **Spawn a Wii composite adapter** from the Objects tab and use it for the console's A/V
+2. **Spawn a Wii composite adapter** from the Wii's card in **Spawn** → **Systems** and use it for the console's A/V
    out, because the Wii does not carry a plain composite lead of its own. Run it to the TV, as on
    [plugging things in](/guide/playing/plugging-in/).
 
@@ -122,6 +124,7 @@ needs its own composite adapter rather than the generic lead the other consoles 
 Both of the console's sockets are on its back panel:
 
 <Image src={backPorts} alt="The Wii's rear panel with two sockets circled: a wide rectangular AV Multi Out connector marked 1, and a smaller sensor bar socket marked 2." />
+<ModelFrom pack="Wii" />
 
 **① AV Multi Out:** everything the console outputs. The composite adapter plugs in here.
 
@@ -135,6 +138,7 @@ Both of the console's sockets are on its back panel:
 	<figure>
 		<Image src={avJack} alt="The Wii's AV Multi Out socket: a wide rectangular connector with a slot along its length." />
 		<figcaption>the socket it goes into</figcaption>
+		<ModelFrom pack="Wii" />
 	</figure>
 </div>
 
@@ -145,10 +149,11 @@ Both of the console's sockets are on its back panel:
 	poster={sensorBarPoster}
 	alt="The Wii sensor bar model rotating, a long thin bar."
 	caption="The sensor bar. It stands on the television and is what the remote points at."
+	pack="Wii"
 />
 
-It is not a controller and nobody holds it, so it lives under **Objects** rather than
-Controllers. It plugs into the Wii and stands on the set.
+It is not a controller and nobody holds it, so it is offered on the Wii's card in **Spawn** → **Systems** rather than under
+**Gear** → **Controllers**. It plugs into the Wii and stands on the set.
 
 ## The Wiimote
 
@@ -187,7 +192,7 @@ and it is louder; put it down across the room and it is faint, as it should be.
 
 The later remote with MotionPlus built in is known to RetroXR too: a remote marked as a
 Plus is announced to the game with MotionPlus fitted, whether or not a dongle is plugged
-in. The remote the Controllers tab spawns is the original; a Plus comes from something
+in. The remote that **Spawn** → **Gear** → **Controllers** offers is the original; a Plus comes from something
 that declares one, such as a [mod](/guide/room/mods/)'s remote shell.
 
 ## Controls
@@ -222,7 +227,7 @@ how you reach them.
 ### Rebinding
 
 The hand bindings above are defaults, not fixed. Change them globally or per system under
-`CONTROLS`.
+**Controls**.
 
 ### On desktop
 
@@ -269,9 +274,10 @@ which a point on a plane cannot express.
 	poster={motionPlusPoster}
 	alt="The Wii MotionPlus dongle rotating, showing the socket on its underside."
 	caption="MotionPlus. It clips onto the base of the remote and adds the gyro that MotionPlus games require."
+	pack="Wii"
 />
 
-Spawn a MotionPlus from the Controllers tab and push it onto the **expansion port** on the
+Spawn a MotionPlus from **Spawn** → **Gear** → **Controllers** and push it onto the **expansion port** on the
 bottom of the Wiimote. Games that need it will then see it.
 
 The Dolphin build RetroXR downloads is a custom fork carrying MotionPlus gyro fixes, along
@@ -281,7 +287,7 @@ fetches it for you, so you do not need to build anything.
 ## The Wii Menu
 
 A Wii's equivalent of a BIOS is its **System Menu**, and RetroXR can install
-it for you. Open `OPTIONS` → **Cores** → **BIOS / Extras**, pick the **Nintendo Wii** tile,
+it for you. Open **Cores** → **BIOS / Extras**, pick the **Nintendo Wii** tile,
 choose a region and install the **Wii System Menu** row. It needs the Dolphin core
 installed first, and it downloads through Dolphin's own online system update, so it takes
 a while and needs the network.

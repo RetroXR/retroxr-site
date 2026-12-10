@@ -16,15 +16,19 @@ Put files into the `books/` folder:
 - **Linux / macOS**: `~/retroxr/books`
 - **Quest**: `/sdcard/Android/data/com.xenu.retroxr/files/books`
 
-Supported: **`.pdf`** and **`.cbz`** (a ZIP of `.jpg`, `.png` or `.webp` page images). CBR
-and loose image files are not listed.
+Supported: **`.pdf`**, **`.epub`** and **`.cbz`** (a ZIP of `.jpg`, `.png` or `.webp` page
+images). CBR and loose image files are not listed.
+
+If you run a [Kavita](/guide/connecting/connectors/kavita/) or
+[Komga](/guide/connecting/connectors/komga/) server, connect it and its libraries appear on
+the same tab, with no copying.
 
 ## Reading one
 
-Open **`SPAWN`** → **Books** and click a title. It drops straight into the hand that
+Open **Spawn** → **Media** → **Books** and click a title. It drops straight into the hand that
 clicked.
 
-![The Books tab of the spawn menu, listing the PDF and CBZ files found in the books folder.](../../../../assets/screenshots/menu_spawn_books.png)
+![The Media tab's Books page, with chips to switch between the books on this device and a connected Kavita server.](../../../../assets/screenshots/menu_spawn_books.png)
 
 Pages are rendered from the file on demand and cached to disk, so the first open of a big
 scan takes a moment and every open after that is instant.
@@ -62,7 +66,7 @@ Point at the book and **click the left thumbstick** for a small panel with two c
 
 ## Game manuals
 
-If a game has been scraped, its row in the **Games** tab has a 📖 button that spawns
+If a game has been scraped, its row in **Spawn** → **Games** has a 📖 button that spawns
 the manual as a book. Leave it open on the desk next to the TV while you play, which is
 what manuals were for.
 

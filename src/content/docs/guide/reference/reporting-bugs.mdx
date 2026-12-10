@@ -16,7 +16,7 @@ A report is far easier to act on with these:
 
 - **What you did**, in enough detail to repeat it: which system, which core, which object.
 - **What you expected**, and what happened instead.
-- **The RetroXR version**, from `OPTIONS` → ABOUT.
+- **The RetroXR version**, from **About**.
 - **Your device**: Quest 3, Quest 2, Quest Pro, Windows (desktop or PCVR), Linux, macOS.
 - **The core and its version**, if it involves a game running.
 - **A log**, if you can get one. This is the part that turns a guess into a fix.
@@ -26,7 +26,7 @@ A report is far easier to act on with these:
 	layout problems a screenshot or a short video is more use.
 </Aside>
 
-Every log opens with the **version and platform** from the About plate, so a
+Every log opens with the **version and platform** from the build plate on **Options** → **Debug**, so a
 log on its own says which build it came from. It also says **why a held object will not
 seat** in a socket, which is worth a look before reporting "it will not plug in".
 
@@ -40,7 +40,7 @@ RetroXR writes its log to a file on the headset, and the
 
 <Steps>
 
-1. Turn on **Web File Manager** in `OPTIONS`. Note the address and the 4-digit PIN that
+1. Turn on **Web File Manager** in **Options** → **File Server**. Note the address and the 4-digit PIN that
    appear under it.
 
 2. On a computer or phone on the same network, open that address in a browser and enter
@@ -146,7 +146,7 @@ Include the log, and say whether the window vanished or froze first, because tho
 different failures.
 </TabItem>
 <TabItem label="A game that will not start">
-Include the system, the core, and whether `CORES` → BIOS / Extras reports anything
+Include the system, the core, and whether **Cores** → **BIOS / Extras** reports anything
 missing. That accounts for most of them (see [BIOS files](/guide/cores/bios/)).
 </TabItem>
 </Tabs>
@@ -155,7 +155,7 @@ missing. That accounts for most of them (see [BIOS files](/guide/cores/bios/)).
 
 Two things account for a large share of reports, and both are quick to rule out:
 
-- **A missing BIOS.** Check `CORES` → BIOS / Extras for that system.
-- **A core that does not suit the game.** Try another from `CORES` → Manager.
+- **A missing BIOS.** Check **Cores** → **BIOS / Extras** for that system.
+- **A core that does not suit the game.** Try another from **Cores** → **Manager**.
 
 Neither is a bug, and checking takes a minute. If it survives both, it is worth reporting.

@@ -1,0 +1,56 @@
+---
+title: Connectors
+description: Point RetroXR at servers you already run, RomM for games and Kavita or Komga for books, and browse them from inside the headset.
+sidebar:
+  label: Overview
+  order: 0
+---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+A connector links RetroXR to a server you already run at home. Instead of copying files into
+the headset, you browse the server's library from the menu and pull down only what you want.
+
+<CardGrid>
+	<LinkCard
+		title="RomM"
+		href="/guide/connecting/connectors/romm/"
+		description="Your game collection, firmware and BIOS files, with saves, save states and memory cards backed up to the server."
+	/>
+	<LinkCard
+		title="Kavita"
+		href="/guide/connecting/connectors/kavita/"
+		description="Comics, manga, PDFs and EPUBs from a Kavita server, on the Books tab."
+	/>
+	<LinkCard
+		title="Komga"
+		href="/guide/connecting/connectors/komga/"
+		description="Comics, manga, PDFs and EPUBs from a Komga server, on the Books tab."
+	/>
+</CardGrid>
+
+## Where they live
+
+All three are set up in the menu under **Options** → **Connectors**, each on its own tab.
+Every one has an **Enable** switch, a **Server URL**, a choice of how to sign in and a
+**Test connection** button that reports what the server holds.
+
+| Connector | What it brings in | Where it shows up |
+| --- | --- | --- |
+| **RomM** | Games, firmware and BIOS | Each system's page under **Spawn**, and **Cores** → **BIOS / Extras** |
+| **Kavita** | Books, comics and manga | **Spawn** → **Media** → **Books**, behind a **Kavita** chip |
+| **Komga** | Books, comics and manga | **Spawn** → **Media** → **Books**, behind a **Komga** chip |
+
+## Things they share
+
+- **Sign in once, keep only a key.** Each one accepts a username and password, swaps them
+  for a key or token the server can revoke, and forgets the password. You can also paste a
+  key you made on the server yourself.
+- **HTTPS by default.** A bare host name is reached over HTTPS. A full `http://` address
+  works, but the screen warns that your key, and any password you sign in with, cross the
+  network unencrypted.
+- **A size budget.** What you download counts against a budget you set in gigabytes. When
+  it is full, the least recently used downloads are cleared first. Files you copied onto
+  the device yourself never count toward it and are never deleted.
+- **The address the server answers on.** The Kavita and Komga connectors do not follow
+  redirects, so give the address the server really serves from, including any sub-path.

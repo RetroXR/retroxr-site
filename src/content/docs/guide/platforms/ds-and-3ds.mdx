@@ -8,6 +8,7 @@ sidebar:
 import { Steps, Aside } from '@astrojs/starlight/components';
 import { Image } from 'astro:assets';
 import Turntable from '../../../../components/Turntable.astro';
+import ModelFrom from '../../../../components/ModelFrom.astro';
 import ndsPoster from '../../../../assets/handheld/nds_poster.png';
 import n3dsPoster from '../../../../assets/handheld/n3ds_poster.png';
 import ndsControls from '../../../../assets/handheld/nds_controls.png';
@@ -24,9 +25,11 @@ stereo rather than the parallax barrier the hardware faked.
 	poster={ndsPoster}
 	alt="The Nintendo DS model rotating, open, showing both screens, the d-pad and the face buttons."
 	caption="The DS, open. Two 256×192 screens in a clamshell."
+	pack="Nintendo DS"
 />
 
 <Image src={ndsControls} alt="The DS with two system controls circled: the volume slider marked 1 and the power light marked 2." />
+<ModelFrom pack="Nintendo DS" />
 
 **① Volume slider** · **② Power light**
 
@@ -80,6 +83,7 @@ can accidentally close the lid or swap your screens mid-game.
 	poster={n3dsPoster}
 	alt="The Nintendo 3DS model rotating, open, showing its two screens of different sizes."
 	caption="The 3DS. Asymmetric screens: a wide top and a smaller touch screen below."
+	pack="Nintendo 3DS"
 />
 
 Everything above applies, plus the thing worth putting a headset on for.
@@ -99,7 +103,7 @@ no sweet spot to sit in and no head-in-a-vice.
 	into Azahar upstream in **2126.1**, so RetroXR downloads the ordinary
 	libretro buildbot build rather than a fork of its own. An **older Azahar, or another
 	Citra-family core, ignores the setting** and outputs a mono frame, which would show
-	through the stereo windows misaligned. Take the recommended core from `CORES` → Download,
+	through the stereo windows misaligned. Take the recommended core from **Cores** → **Download**,
 	as described in [downloading and managing cores](/guide/cores/downloading/).
 </Aside>
 
@@ -115,6 +119,7 @@ It works **live, while a game is running**, because the core re-reads the settin
 and the position is remembered for the next time you boot.
 
 <Image src={n3dsControls} alt="The 3DS with three system controls circled: the 3D depth slider on the lid's right edge marked 1, the volume slider on the left edge marked 2, and the power button marked 3." />
+<ModelFrom pack="Nintendo 3DS" />
 
 **① 3D depth slider**, on the lid's right edge with `3D` printed beside it, exactly where
 the hardware put it. **② Volume slider**. **③ Power**.
@@ -129,7 +134,7 @@ hotkeys the cores bind are exactly the ones RetroXR masks out.
 
 ## Cartridges
 
-Spawn a game from `SPAWN` → **Games** and push it into the slot. It works the same as on any
+Spawn a game from **Spawn** → **Games** and push it into the slot. It works the same as on any
 other machine, which [cartridges, discs and memory cards](/guide/playing/cartridges-and-discs/)
 covers. DS and 3DS games spawn as modeled cartridges of the right shape for each system.
 

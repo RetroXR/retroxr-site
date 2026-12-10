@@ -11,7 +11,7 @@ manual under the lid and the box art printed on the paper.
 
 ## Spawning a game in its case
 
-Open **`SPAWN`** → **Games**, pick a disc system, and find the game. Its row has a
+Open **Spawn** → **Games**, pick a disc system, and find the game. Its row has a
 **case button** just left of the title. The icon is the shape of the case the game
 gets, square or tall, and shows two discs for a set that has several.
 
@@ -119,8 +119,8 @@ manual in the lid and the card in its holder. See
 
 ## An empty case
 
-To spawn a case with nothing in it, turn on **`OPTIONS`** → **General** → **Cases in the
-Objects List**. Every case RetroXR has a model of then appears on **`SPAWN`** →
+To spawn a case with nothing in it, turn on **Options** → **General** → **Cases in the
+Objects List**. Every case RetroXR has a model of then appears on **Spawn** → **Room** →
 **Objects**, empty and with blank paper. The setting is off by default.
 
 Music CDs and DVDs come in cases too. See [CD player](/guide/room/music/#case-art) and

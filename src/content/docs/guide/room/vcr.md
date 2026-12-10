@@ -35,15 +35,15 @@ is.
 
 ## Watching something
 
-1. Open **`SPAWN`** → **Videos** and click a file. A **VHS tape** spawns carrying it, the
+1. Open **Spawn** → **Media** → **Videos** and click a file. A **VHS tape** spawns carrying it, the
    same way a cartridge carries a ROM.
-2. From **Objects**, spawn a **VCR** and a **TV**.
+2. From **Spawn** → **Room**, spawn a **VCR** from **Electronics** and a **TV** from **TVs**.
 3. Run the VCR's A/V lead into the TV. See [plugging things
    in](/guide/playing/plugging-in/).
 4. Push the tape into the slot.
 5. Press **PLAY**.
 
-![The VCR stand-in: a black deck with a tape slot, a glowing counter and clock display, and play, pause, stop, rewind, fast-forward and eject buttons.](../../../../assets/screenshots/obj_vcr.png)
+![The RETRO XR VCR: a black deck with a tape door, a display window and a row of transport buttons, with a power button in the corner.](../../../../assets/screenshots/obj_vcr.png)
 
 ## The buttons
 

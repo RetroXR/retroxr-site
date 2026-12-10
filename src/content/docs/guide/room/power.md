@@ -13,7 +13,7 @@ only if you ask it to.
 Power simulation is **off by default**. With it off, every device runs whether or not
 anything is plugged into it, and you can ignore this page.
 
-To turn it on, go to `OPTIONS` → **General** → **Enable Power Simulation**. From then on, a
+To turn it on, go to **Options** → **General** → **Enable Power Simulation**. From then on, a
 device only runs when a live supply reaches it.
 
 A room with **no wall outlet** powers everything anyway, so turning it on never leaves you
@@ -21,7 +21,7 @@ in a room where nothing can work.
 
 ## Outlets for your region
 
-Wall outlets follow the region you pick in `OPTIONS` → **General**. Changing it swaps the
+Wall outlets follow the region you pick in **Options** → **General**. Changing it swaps the
 room's sockets and the plugs that fit them, and the room stays plugged in when you do.
 
 Each region has its own **power strip**, and there is a **universal travel adapter** for a

@@ -10,10 +10,10 @@ go into the machine.
 
 ## Cartridges
 
-Open **`SPAWN`** → **Games** and click a game. The cartridge spawns into the hand
+Open **Spawn** → **Games** and click a game. The cartridge spawns into the hand
 that clicked, already carrying that ROM.
 
-![The Games tab: a grid of systems with box art, each showing how many games it holds.](../../../../assets/screenshots/menu_spawn_cartridges.png)
+![The Games tab: systems grouped by maker, each tile showing how many of its games are on the device out of how many there are, with a search across every system.](../../../../assets/screenshots/menu_spawn_cartridges.png)
 
 Push it into the console's slot. **It has to go in the right way up.** A cartridge held
 upside down will not seat, exactly as it would not have then.

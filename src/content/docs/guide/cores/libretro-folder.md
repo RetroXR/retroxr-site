@@ -41,7 +41,7 @@ libretro/
 
 ### cores
 
-One file per emulator. These arrive through `CORES` → Download and there is no reason to
+One file per emulator. These arrive through **Cores** → **Download** and there is no reason to
 put them here by hand, because a core dropped in manually will not be registered in the manifest.
 
 ### system
@@ -55,7 +55,7 @@ system wants, by exact name, and where they go.
 
 ### core_options
 
-Your settings for each core, written when you change something in `CORES` → Manager. If a
+Your settings for each core, written when you change something in **Cores** → **Manager**. If a
 core is behaving strangely and you want a clean slate, resetting its options from the
 Manager rewrites the file for you, which is safer than editing it.
 
@@ -112,8 +112,8 @@ delete it and let RetroXR fetch it again.
 
 In rough order of what to try:
 
-1. **Reset the core's options** in `CORES` → Manager. Most odd behavior is a setting.
-2. **Check its BIOS** in `CORES` → BIOS / Extras. A missing required file usually shows as
+1. **Reset the core's options** in **Cores** → **Manager**. Most odd behavior is a setting.
+2. **Check its BIOS** in **Cores** → **BIOS / Extras**. A missing required file usually shows as
    a machine that powers on and does nothing.
 3. **Re-download the core.** It replaces the file in `cores/`.
 4. **Try a different core** for that system, if one exists.

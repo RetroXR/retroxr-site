@@ -5,6 +5,7 @@ description: Nintendo's satellite modem for the Super Famicom, the BS-X cartridg
 
 import { Aside } from '@astrojs/starlight/components';
 import Turntable from '../../../../components/Turntable.astro';
+import ModelFrom from '../../../../components/ModelFrom.astro';
 import stackPoster from '../../../../assets/satellaview/stack_poster.png';
 import memoryPackPoster from '../../../../assets/satellaview/memory_pack_poster.png';
 import packContents from '../../../../assets/satellaview/pack_contents.png';
@@ -32,7 +33,8 @@ Three separate objects stack up:
 	src="/video/satellaview/stack.mp4"
 	poster={stackPoster}
 	alt="The assembled Satellaview stack rotating: the base station on the bottom, the Super Famicom standing on it, the BS-X cartridge upright in the console's slot, and an 8M Memory Pack seated in the well in the cartridge's roof."
-	caption="All four layers at once: base station, console, BS-X cartridge, memory pack. The Super Famicom wears the procedural stand-in, since it has no modeled shell yet."
+	caption="All four layers at once: base station, console, BS-X cartridge, memory pack."
+	pack="Super Nintendo and Super Famicom"
 />
 
 That layering is the real hardware's, not a simplification. The base station genuinely has
@@ -84,7 +86,8 @@ The LED interface that carries it went into RetroXR's snes9x fork for exactly th
 
 A pack is a **medium, not a game**, and RetroXR treats it as one.
 
-![An 8M Memory Pack: a red cartridge shell with a large blank cream label across its face.](../../../../assets/satellaview/memory_pack_poster.png)
+![An 8M Memory Pack: a gray cartridge shell with its printed label across the face and two screws below it.](../../../../assets/satellaview/memory_pack_poster.png)
+<ModelFrom pack="Super Nintendo and Super Famicom" />
 
 ### Minting a blank one
 
@@ -92,11 +95,11 @@ A blank pack is something you had to *buy*, because a broadcast needs somewhere 
 other platform's media arrives as a dump of something that already exists. So the
 Satellaview shelf is the one place in RetroXR that can **mint a new medium**.
 
-Open `SPAWN` → **`Games`**, find **Satellaview**, and the button at the top right of its
-shelf is **+ New Memory Pack**. Press it and a blank, correctly formatted 8 Mbit pack
+Open **Spawn** → **Games**, find **Satellaview**, and the button just under the
+search box is **+ New Memory Pack**. Press it and a blank, correctly formatted 8 Mbit pack
 appears in your library, ready to receive.
 
-![The spawn menu on the Games tab, opened on the Satellaview shelf. Its toolbar carries a search box, source and region filters, a resync button, and at the far right the New Memory Pack button, circled.](../../../../assets/satellaview/new_memory_pack.png)
+![The Games tab opened on the Satellaview, with a search box, source and region filters and view buttons along the top, and the New Memory Pack button circled below them, above the grid of Satellaview programs.](../../../../assets/satellaview/new_memory_pack.png)
 
 New packs are named for you and simply count up (`MEMORY PACK.bs`, `MEMORY PACK 2.bs`,
 `MEMORY PACK 3.bs`), so mint as many as you want to keep transmissions on separate media.

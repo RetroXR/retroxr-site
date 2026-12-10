@@ -10,10 +10,10 @@ import { Image } from 'astro:assets';
 import controlsTab from '../../../../assets/screenshots/menu_controls.png';
 import controllersTab from '../../../../assets/screenshots/menu_spawn_controllers.png';
 
-Everything that presses a button in RetroXR is rebindable, and it all lives under the
-**`CONTROLS`** tab.
+Everything that presses a button in RetroXR is rebindable, and it all lives on the
+**Controls** page.
 
-<Image src={controlsTab} alt="The CONTROLS tab, listing gamepad buttons against their bound keys: D-pad up, down, left and right on W, S, A and D, and the face buttons on the numeric keypad." />
+<Image src={controlsTab} alt="The Controls page for keyboard and mouse: a gamepad drawing with a line from each button to its key, the D-pad on W, A, S and D and the face buttons on the numeric keypad." />
 
 Each row is one control on the emulated machine, with whatever currently drives it beside
 it. Change a row and it takes effect immediately.
@@ -41,7 +41,7 @@ The most specific one wins. So you can set a layout you like everywhere, and sti
 one console its own arrangement without disturbing the rest.
 
 This applies to **both** the XR controllers and any external gamepad, so each
-platform can carry its own map for either, set from the `CONTROLS` menu.
+platform can carry its own map for either, set from the **Controls** page.
 
 <Aside type="note" title="A per-system map is a whole map">
 	Giving a platform its own layout takes a complete copy of your bindings at that moment,
@@ -82,7 +82,7 @@ These read from the same file and follow the same global-then-per-system rule.
 A real gamepad, keyboard or mouse reaches a machine through a **receiver**. That is a small box
 you plug into a controller port, rather than anything you configure in a menu.
 
-<Image src={controllersTab} alt="The Controllers tab of the spawn menu, listing a primitive controller, ray gun, mouse and keyboard." />
+<Image src={controllersTab} alt="The Gear tab's Controllers page: tiles for the primitive controller, light gun, mouse, keyboard, Wiimote, Nunchuk and Wii MotionPlus." />
 
 <Aside type="caution">
 	Receivers only appear in that list once their device is actually connected. The
@@ -103,11 +103,11 @@ Lock** capture is on. Off, the keys still belong to you.
 ## Comfort settings are elsewhere
 
 Turning style, snap angle, the movement vignette, height and world scale are not bindings.
-They are under `OPTIONS`, and covered on [graphics and
+They are under **Options**, and covered on [graphics and
 comfort](/guide/reference/graphics-and-comfort/).
 
 :::caution[Needs an in-headset pass]
 The layering model and the per-device maps are read from the bindings source and are
-accurate. The exact controls on the `CONTROLS` tab, such as how a row is rebound and whether
+accurate. The exact controls on the **Controls** page, such as how a row is rebound and whether
 per-system is a toggle or a separate page, have not been checked against a running build.
 :::

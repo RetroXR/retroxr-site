@@ -42,7 +42,7 @@ up the controller.
 - **Move the screen**: point at it and hold **grip** to carry it. While gripping, push the
   stick **up or down** for distance and **left or right** for size. Or trigger-drag its
   corner handle.
-- **Background**: black by default. Turn on **Passthrough in Focus Mode** in `OPTIONS`
+- **Background**: black by default. Turn on **Passthrough in Focus Mode** in **Options**
   to see your real surroundings around the screen instead.
 - **Leave**: point at the screen and click the right thumbstick again, and the room comes
   back.
@@ -51,7 +51,7 @@ On desktop the same thing is `F11`. See [desktop controls](/guide/reference/desk
 
 ## Moving
 
-Locomotion is configurable in **`OPTIONS`**:
+Locomotion is configurable in **Options**:
 
 - **Slide** or **teleport** movement.
 - **Snap** or **smooth** turning, with an adjustable snap angle.

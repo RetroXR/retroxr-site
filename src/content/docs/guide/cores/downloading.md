@@ -5,14 +5,14 @@ sidebar:
   order: 2
 ---
 
-Everything here lives under the **`CORES`** section of the menu, which has three views.
+Everything here lives on the menu's **Cores** page, which has three tabs.
 
 ## Download
 
 A scrollable grid of every system RetroXR knows about, each showing how many cores are
 available for it.
 
-![The core downloader: the CORES tab's Download view, a scrollable grid of systems with the number of available cores for each.](../../../../assets/screenshots/cores_scrolled.png)
+![The core downloader, on the Cores page's Download tab: Download All Recommended and Update All Cores buttons above systems grouped by maker, each tile showing how many cores it has.](../../../../assets/screenshots/cores_scrolled.png)
 
 Pick a system, pick a core, and it downloads in the headset. No PC, no unzipping, no
 copying files.
@@ -24,7 +24,7 @@ Where a system has an obvious best choice it is marked **recommended**.
 Once you have more than one core for a system, this is where you say which one it launches
 with. Systems are shown as a grid, each labeled with its current default.
 
-![The core Manager: a grid of systems, each labeled with its currently selected core.](../../../../assets/screenshots/cores_manager.png)
+![The core Manager: systems grouped by maker, each tile labeled with the core it launches with.](../../../../assets/screenshots/cores_manager.png)
 
 This is also where **core options** live. Every core exposes its own settings, such as region,
 video filters, accuracy trade-offs and controller emulation, and you can change them here,
@@ -37,7 +37,7 @@ optional. It has [its own page](/guide/cores/bios/).
 
 ## Where all of this actually lives
 
-Everything the `CORES` section touches is written into one folder, `libretro/`:
+Everything the **Cores** page touches is written into one folder, `libretro/`:
 
 | Platform | Path |
 | --- | --- |

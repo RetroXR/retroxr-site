@@ -1,18 +1,25 @@
 ---
+import ModelFrom from './ModelFrom.astro';
+
 interface Props {
 	src: string;
 	poster?: ImageMetadata;
 	caption: string;
 	alt: string;
+	/** The mod.io pack the model shown comes from, when it is not the game's built-in model. */
+	pack?: string;
 }
 
-const { src, poster, caption, alt } = Astro.props;
+const { src, poster, caption, alt, pack } = Astro.props;
 ---
 
 <figure class="rxr-turntable">
 	<video src={src} poster={poster?.src} autoplay loop muted playsinline aria-label={alt}
 	></video>
-	<figcaption>{caption}</figcaption>
+	<figcaption>
+		{caption}
+		{pack && <ModelFrom pack={pack} />}
+	</figcaption>
 </figure>
 
 <style>

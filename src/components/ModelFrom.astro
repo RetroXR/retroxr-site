@@ -1,0 +1,22 @@
+---
+/** A footnote under a picture whose model comes from a mod.io pack rather than the game's built-in model. */
+interface Props {
+	pack: string;
+}
+
+const { pack } = Astro.props;
+---
+
+<p class="rxr-model-from">
+	Model from the {pack} pack on <a href="https://mod.io/g/retroxr">mod.io</a>. The pack's model carries
+	the hardware's logos and trademarks, which are left off here. Without the pack, the game uses its own
+	simpler model.
+</p>
+
+<style>
+	.rxr-model-from {
+		margin-top: 0.35rem;
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-4);
+	}
+</style>

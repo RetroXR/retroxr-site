@@ -1,6 +1,6 @@
 ---
 title: Spawning things
-description: How the spawn menu works, and what each of its tabs gives you.
+description: How the spawn menu works, and what each of its pages gives you.
 sidebar:
   order: 1
 ---
@@ -14,28 +14,35 @@ happens.
 The panel appears in front of you, facing the way you were looking. Point at it and pull
 the **trigger** to click.
 
-## The tabs
+## The pages
 
-Across the top are the sections of the menu:
+Down the left side is a rail of pages:
 
-| Tab | What it is for |
+| Page | What it is for |
 | --- | --- |
-| `SPAWN` | Bringing objects into the room |
-| `CORES` | Downloading emulators, picking defaults, checking BIOS |
-| `CONTROLS` | Input bindings |
-| `OPTIONS` | App settings, including the web file manager |
-| `GRAPHICS` | Quality, resolution, refresh rate, performance HUD |
-| `SCENE` | Rooms, and saving or restoring a layout |
-| `NET` | Netplay |
-| `MODS` | Browsing and installing [mods](/guide/room/mods/) |
-| `ABOUT` | Credits, licenses and the donate link |
+| **Spawn** | Bringing objects into the room |
+| **Room** | Rooms, saving or restoring a layout, and everything you have spawned |
+| **Online** | Netplay sessions, and checking you are ready to join one |
+| **Cores** | Downloading emulators, picking defaults, checking BIOS |
+| **Mods** | Browsing and installing [mods](/guide/room/mods/) |
+| **Controls** | Input bindings |
+| **Graphics** | Quality, resolution, refresh rate, performance HUD |
+| **Options** | App settings, including the web file manager and connected servers |
+| **Activity** | Downloads, syncs and scraping: what is running, finished or failed |
+| **About** | Credits, updates and the welcome page |
 
-![The SPAWN tab's Systems grid: one tile per console, each showing how many items it has, with a filter box and a compact toggle.](../../../../assets/screenshots/menu_spawn_systems.png)
+The X at the bottom of the rail closes the menu.
+
+![The Spawn page's Systems tab: consoles grouped by maker, one tile each showing how many items it has, with a filter box and Compact and By Maker toggles.](../../../../assets/screenshots/menu_spawn_systems.png)
 
 ## What you can spawn
 
-Under `SPAWN` there are ten tabs: Systems, Games, TVs, Books, Videos, DVDs, CDs,
-Tapes, Objects and Controllers:
+**Spawn** opens on two tabs, **Systems** and **Games**, followed by three groups, each
+with tabs of its own:
+
+- **Room**: **TVs**, **Furniture**, **Electronics** and **Objects**
+- **Media**: **Books**, **Videos**, **DVDs**, **CDs**, **Tapes**, **Records** and **Posters**
+- **Gear**: **Controllers** and **Power**
 
 **Games**: your ROMs. Clicking one spawns a cartridge carrying that game, straight
 into the hand that clicked. If a game has been scraped, its row also has a 📖 button that
@@ -45,7 +52,7 @@ the disc it is in a multi-disc set.
 The search box covers every game across all systems, and matches system names and regional
 titles as well as the game's own name.
 
-With a [RomM server](/guide/connecting/romm/) connected, a source filter narrows the list
+With a [RomM server](/guide/connecting/connectors/romm/) connected, a source filter narrows the list
 to **All**, **Downloaded**, **Downloaded + local**, **Not downloaded** or **Local only**.
 *Downloaded + local* is everything you can spawn right now without waiting on the
 network.
@@ -54,30 +61,38 @@ Some cartridges come in more than one shape or color. To choose, **hold the butt
 second** instead of clicking it. See
 [cartridges and discs](/guide/playing/cartridges-and-discs/#shells-colors-and-regions).
 
-**Books**: your PDFs and CBZs, as physical books.
+**Spawn** → **Media** → **Books**: your PDFs, EPUBs and CBZs, as physical books.
 
-**Videos**: your video files, as VHS tapes.
+**Spawn** → **Media** → **Videos**: your video files, as VHS tapes.
 
-**DVDs**: your disc images, as DVDs.
+**Spawn** → **Media** → **DVDs**: your disc images, as DVDs.
 
-**Objects**: the hardware itself, meaning the VCR, the DVD player, the CD player, cassette
-player and vinyl player, speakers, surround cabinets, a subwoofer, stands and an amplifier,
-headphones, the antenna, the TV remote, every kind of A/V cable, the RF switch and the AV
-switch, power strips and adapters, the Wii sensor bar, a table to stand things on,
-somewhere to sit (a chair, stool, cushion, sofa or bed), the room's own props like the
-storage box, and any props from [mods](/guide/room/mods/) you have enabled.
+**Spawn** → **Room** → **Electronics**: the hardware itself, meaning the VCR, the DVD player, the CD
+player, cassette player and record player, speakers, surround cabinets, a subwoofer and an
+amplifier, headphones, the antenna, the TV remote, the AV switch, and every kind of cable
+and adapter.
 
-To get rid of something, drag it onto the **trash can** in the spawn menu, or use the
-delete button on its own menu. `SCENE` → **Objects** lists everything you have spawned, so
-you can find or delete it.
+**Spawn** → **Room** → **Furniture**: a table to stand things on, TV stands, bookcases, desks, speaker
+stands, and somewhere to sit (a chair, stool, cushion, sofa or bed).
+
+**Spawn** → **Room** → **Objects**: the room's own props, like the **Storage Box**, and any props from
+[mods](/guide/room/mods/) you have enabled.
+
+An accessory that belongs to one console, such as the Wii's sensor bar or the NES's RF switch, is
+on that console's card in **Systems**. Power cords, power strips and AC adapters are under
+**Spawn** → **Gear** → **Power**.
+
+To get rid of something, drop it into a **storage box**, or use the delete button on its
+own menu. **Room** → **Objects** lists everything you have spawned, so you can find or
+delete it.
 
 The room starts empty and you furnish it, so even the **table** is something you spawn. The
 bin is a **storage box**: things dropped into it are animated away rather than simply
 disappearing.
 
-![The Objects tab, listing spawnable hardware: trash can, VCR, DVD player, CD player, cassette player and more.](../../../../assets/screenshots/menu_spawn_objects.png)
+![The Room tab's Electronics page: tiles for the VCR, DVD player, CD player, cassette player, record player, AV switch, TV remote and a row of cables.](../../../../assets/screenshots/menu_spawn_objects.png)
 
-**Controllers**: pads, peripherals and the receivers they plug into.
+**Spawn** → **Gear** → **Controllers**: pads, peripherals and the receivers they plug into.
 
 Color variants that are their own machine get their own tile in the Systems grid: the
 **Game Boy Color**, **WonderSwan Color** and **Neo Geo Pocket Color** sit beside the
@@ -87,7 +102,7 @@ Consoles that grew add-ons, such as a Sega CD, a 32X, a 64DD or a Super Game Boy
 their expansion from the **Systems** grid, filed under the system whose media it takes. See
 [expansion hardware](/guide/playing/expansion-hardware/).
 
-![The Controllers tab, listing a primitive controller, ray gun, mouse and keyboard.](../../../../assets/screenshots/menu_spawn_controllers.png)
+![The Gear tab's Controllers page: tiles for the primitive controller, light gun, mouse, keyboard, Wiimote, Nunchuk and Wii MotionPlus.](../../../../assets/screenshots/menu_spawn_controllers.png)
 
 ## Picking things up and putting them down
 
@@ -105,7 +120,7 @@ to chase it across the floor.
 
 ## Keeping a layout
 
-A room you have wired up is worth keeping. The `SCENE` tab saves the whole arrangement,
+A room you have wired up is worth keeping. **Room** saves the whole arrangement,
 including every object, where it sits and what is plugged into what, and restores it later.
 
 See [rooms and saving](/guide/room/rooms-and-saving/).

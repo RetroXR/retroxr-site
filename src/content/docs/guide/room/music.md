@@ -40,7 +40,7 @@ name on it. A mod's cassette shell wears the album's pictures on its own labels.
 
 ### Case art
 
-A row in **`SPAWN`** → **CDs** has a **case button** just left of the name. Click it and
+A row in **Spawn** → **Media** → **CDs** has a **case button** just left of the name. Click it and
 the album spawns in a jewel case with its disc on the hub. The case's paper is your own
 pictures, found by name the same way as label art:
 
@@ -86,8 +86,8 @@ plays the whole album.
 
 ## Playing something
 
-Spawn a **CD player**, a **cassette deck** or a **record player** from **`SPAWN`** →
-**Objects**, along with a pair of **speakers**. Wire the deck to the speakers with a 3.5 mm lead, put a disc or a
+Spawn a **CD player**, a **cassette deck** or a **record player** from **Spawn** →
+**Room** → **Electronics**, along with a pair of **speakers**. Wire the deck to the speakers with a 3.5 mm lead, put a disc or a
 cassette in, and press play.
 
 A deck can feed a television's audio input too, and from there a full surround rig. See

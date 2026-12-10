@@ -5,8 +5,8 @@ sidebar:
   order: 5
 ---
 
-Walking over to a deck to press pause gets old. Spawn a **TV Remote** from **`SPAWN`** →
-**Objects**.
+Walking over to a deck to press pause gets old. Spawn a **TV Remote** from **Spawn** →
+**Room** → **Electronics**.
 
 ![The TV remote, held in a hand, with its floating command menu popped up above it: eject, a direction pad with a center OK, transport buttons, a menu button, and audio and subtitle cells.](../../../../assets/screenshots/obj_remote.png)
 

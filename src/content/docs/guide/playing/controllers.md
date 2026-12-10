@@ -10,9 +10,9 @@ pick it up, and it works.
 
 ## Virtual pads
 
-![The Controllers tab of the spawn menu, listing a primitive controller, ray gun, mouse and keyboard.](../../../../assets/screenshots/menu_spawn_controllers.png)
+![The Gear tab's Controllers page: tiles for the primitive controller, light gun, mouse, keyboard, Wiimote, Nunchuk and Wii MotionPlus, above a Detected Pads list.](../../../../assets/screenshots/menu_spawn_controllers.png)
 
-Open **`SPAWN`** → **Controllers**. Alongside the generic retro pad there are
+Open **Spawn** → **Gear** → **Controllers**. Alongside the generic retro pad there are
 system-specific ones, such as an NES pad, an Atari CX40 stick and a Virtual Boy pad, plus
 peripherals: a multitap for more players, a light gun, a mouse, and a keyboard.
 
@@ -26,7 +26,7 @@ Then pick the pad up and play. Your thumbs drive the buttons directly.
 Every button on every controller, handheld, VMU, Nunchuk and light gun can
 also be **pressed with a fingertip**, as you would press a button on a pad lying on the
 desk. A D-pad takes a press on each of its arms, and a handheld's buttons still go in when
-it is switched off. Turn it off with **Press Controller Buttons by Touch** in `OPTIONS`; it
+it is switched off. Turn it off with **Press Controller Buttons by Touch** in **Options** → **General**; it
 is on by default.
 
 ## Using a real gamepad, keyboard or mouse
@@ -77,10 +77,10 @@ microphone up to your face as you would have.
 | **Famicom** | Controller II's built-in microphone | Nothing to plug, since it is part of the second pad | Talk; the console hears only how loud you are |
 
 The N64's VRU also needs its voice-recognition data, a separate English or Japanese
-download under **`BIOS / Extras`** for Mupen64Plus. See
+download under **Cores** → **BIOS / Extras** for Mupen64Plus. See
 [BIOS and firmware](/guide/cores/bios/).
 
-The microphone RetroXR listens to, and whether it may listen at all, are in `OPTIONS`.
+The microphone RetroXR listens to, and whether it may listen at all, are in **Options** → **General**.
 
 :::caution[Needs an in-headset pass]
 This page is written from the code rather than from a session in the headset. The general

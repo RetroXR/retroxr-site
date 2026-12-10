@@ -1,0 +1,128 @@
+---
+title: RomM
+description: Point RetroXR at your own RomM server, pair it by scanning a QR code, and sync saves back.
+sidebar:
+  order: 1
+---
+
+import { Steps, Aside } from '@astrojs/starlight/components';
+import tokenList from '../../../../../assets/romm/romm_token_list.png';
+import createToken from '../../../../../assets/romm/romm_create_token.png';
+import deliverToken from '../../../../../assets/romm/romm_deliver_token.png';
+import pairQr from '../../../../../assets/romm/romm_pair_qr.png';
+import rommOptions from '../../../../../assets/connectors/menu_options_romm.png';
+import { Image } from 'astro:assets';
+import RommMark from '../../../../../components/RommMark.astro';
+
+[RomM](https://romm.app) is a self-hosted library manager for a ROM collection. If you run
+one, RetroXR talks to it directly, so instead of copying files into the headset, you
+browse your whole collection from inside it and pull down only what you want to play.
+
+Saves sync back the other way, so a game you played in the headset carries on where you
+left off elsewhere.
+
+## Pairing, step by step
+
+The awkward part of connecting anything in VR is typing a server address and a long API
+key through a floating keyboard. RomM avoids that entirely: it shows a QR code, and you
+look at it through the headset's camera.
+
+<Steps>
+
+1. **Open RomM in a browser** on your computer and sign in.
+
+2. **Click your avatar** in the top-right, then **Client API Tokens** under *Library*.
+
+   <Image src={tokenList} alt="The Client API Tokens page in RomM, listing existing tokens by name with their permissions, expiry and last-used date, above a Create button." />
+
+3. **Click Create.** Give the token a name you will recognize (`RetroXR` is the obvious
+   one) and leave the permissions alone. RetroXR uses the full set to browse your
+   library, download games and firmware, and write saves back.
+
+   <Image src={createToken} alt="The Create new API token dialog: a token name field, an expiration dropdown set to Never, and a grid of permission checkboxes covering personal, library, administration and other scopes, all ticked." />
+
+4. **Choose how to deliver it.** The token is shown exactly once. Press **Pair device**,
+   not *Copy token*, unless you genuinely want to type it by hand.
+
+   <Image src={deliverToken} alt="The Deliver token dialog: a warning that the token will not be shown again, and two buttons, Copy token and Pair device." />
+
+5. **A QR code appears with a short pairing code and a countdown.** It is only valid for
+   about a minute, so have the headset on before you get here.
+
+   <Image src={pairQr} alt="The Pair device dialog, showing a QR code with the RomM logo in its center, a pairing code beneath it, and a countdown timer." />
+
+6. **In RetroXR**, open **Options** → **Connectors** → **RomM** and press the scan button on
+   the **Server URL** row. Look at your monitor through the headset. The code carries your
+   server's address as well as the pairing code, so both fields fill themselves in, and
+   RetroXR reports *Paired with RomM*.
+
+</Steps>
+
+
+<Aside type="caution" title="Camera permission">
+	Scanning uses the headset's external camera, so the scan button only appears on a Quest 3
+	or 3S. The first time, Quest asks for camera permission: allow it, then press scan again.
+</Aside>
+
+## Typing the pair code instead
+
+On a headset without the camera, or on a PC, the short code under the QR (like `MXWT-SDZE`)
+does the same job. Set **Sign in with** to **API token**, type the server address into
+**Server URL** and the code into **Pair code**. It is only valid while the countdown in
+RomM is running.
+
+## Other ways to sign in
+
+<Image src={rommOptions} alt="The RomM tab under Options, Connectors: switches for Enable RomM library and Back up saves and states, the Server URL field with a warning about unencrypted http, Sign in with set to API token, the API token and Pair code fields, and Cache budget set to 20 GB." />
+
+
+- **API token.** Press *Copy token* in step 4 instead and paste it into **API token**.
+- **Username and password.** Set **Sign in with** to **Username + password**. The password
+  is never written to the device, so it is asked for again after a restart. Press
+  **Convert to a token** to swap it for a token RomM can revoke, and RetroXR stops needing
+  the password at all.
+
+## <RommMark />What you get
+
+- **Browse the whole collection.** Each system's page under **Spawn** lists what RomM holds
+  beside what is on the device. A source filter narrows it to **Downloaded**, **Not
+  downloaded** or **Local only**, and the search reaches the server for systems you have not
+  opened yet.
+- **Download games on demand.** Press one and it downloads in the background. An
+  interrupted download picks up where it stopped, and multi-disc games are unpacked ready
+  to play.
+- **Firmware and BIOS** files from the server, under **Cores** → **BIOS / Extras**, one at a
+  time or all at once. See [BIOS files](/guide/cores/bios/).
+- **Saves and save states backed up.** With **Back up saves and states** on (it is by
+  default), battery saves and save states, with their screenshots, go up to RomM as they
+  are written, and a state made on one device can be loaded on another. When the server and
+  the headset disagree about a save, the server's copy is kept as a separate save, so
+  nothing is overwritten.
+- **Memory cards, one save at a time.** Every save on a PlayStation, PlayStation 2,
+  GameCube, Saturn, Sega CD, 3DO, Dreamcast or Xbox card, or an N64 Controller Pak, is backed up
+  as its own entry on the server. Restoring is up to you: choose **Restore a save from
+  RomM** on the card. See [saves](/guide/connecting/saves/).
+
+### Space on the device
+
+Downloaded games count against **Cache budget (GB)** (20 GB to start). When it is full, the
+games you played least recently are cleared first. Games you copied onto the device
+yourself never count toward it and are never deleted. **Sync all now** refreshes every
+system's list from the server in one go.
+
+## If uploads are refused
+
+If the status line ends *uploads not permitted by this token*, or a backup reports that
+RomM will not accept uploads, the token has no permission to write saves. Give it the
+assets write permission in RomM (or make a new token with the full set, as in step 3),
+then press **Test connection**.
+
+## Known rough edges
+
+- **Very large platforms can be slow to sync.** A system with thousands of entries is much
+  heavier than a handful of favorites.
+- RetroXR reads your library as **individual files**, so how your collection is organized
+  on the server affects what you see.
+- **Collections are not browsable yet.** Browse by system instead.
+- A RomM platform RetroXR cannot match to a system is listed as *unmapped* on the RomM
+  screen, and its games are not shown.

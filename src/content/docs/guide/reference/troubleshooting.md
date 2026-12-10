@@ -31,7 +31,7 @@ what you see reflects the state of your wiring. In rough order of likelihood:
 
 ## A game appears but will not start
 
-- The system needs a **BIOS** you have not supplied. Check `CORES` → BIOS / Extras,
+- The system needs a **BIOS** you have not supplied. Check **Cores** → **BIOS / Extras**,
   and see [BIOS files](/guide/cores/bios/).
 - The core installed for that system cannot run that particular title. Try another core
   from the Manager.
@@ -58,15 +58,15 @@ not noticed. Pick it up and drop it again. This is a known bug.
 
 ## The web file manager will not load
 
-- It is switched off. Turn on **Web File Manager** in `OPTIONS`.
+- It is switched off. Turn on **Web File Manager** in **Options** → **File Server**.
 - The computer is on a different network from the headset. A guest network or a VPN will
   do this.
 - The address changed. It is tied to the headset's local IP, which can move between
-  sessions; re-read it from the options screen.
+  sessions; re-read it from **Options** → **File Server**.
 
 ## Performance is poor
 
-Open **`GRAPHICS`**. Render scale, refresh rate and quality preset are all there, and
+Open **Graphics**. Render scale, refresh rate and quality preset are all there, and
 there is a performance HUD you can mount in view or on your wrist to see what is actually
 costing you.
 

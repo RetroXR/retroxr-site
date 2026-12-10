@@ -7,6 +7,7 @@ sidebar:
 
 import { Steps, Aside } from '@astrojs/starlight/components';
 import Turntable from '../../../../components/Turntable.astro';
+import ModelFrom from '../../../../components/ModelFrom.astro';
 import pspPoster from '../../../../assets/psp/psp_poster.png';
 import pspControls from '../../../../assets/psp/psp_controls.png';
 import { Image } from 'astro:assets';
@@ -18,6 +19,7 @@ The PlayStation Portable, modeled as the PSP-1000 with its 480×272 widescreen.
 	poster={pspPoster}
 	alt="The PSP model rotating: a wide slab handheld with a screen in the middle, a d-pad on the left and face buttons on the right."
 	caption="The PSP. Media is the UMD, and it loads through a door in the back edge rather than a slot on top."
+	pack="PSP"
 />
 
 ## The power switch has to be held
@@ -46,7 +48,7 @@ the back edge**.
 
 <Steps>
 
-1. Spawn a game from `SPAWN` → **Games**.
+1. Spawn a game from **Spawn** → **Games**.
 2. Release the UMD door with the **latch** on the back edge.
 3. Put the disc in and close the door.
 4. Hold the power switch until it comes on.
@@ -77,6 +79,7 @@ The face buttons follow the same glyph-position convention as everything else in
 | **△** | X |
 
 <Image src={pspControls} alt="The PSP with four system controls circled: the power switch marked 1, the OPEN latch marked 2, the volume keys marked 3, and the power LED marked 4." />
+<ModelFrom pack="PSP" />
 
 **① Power switch**: the slider you hold. **② OPEN**: the sprung UMD latch.
 **③ Volume − / +**. **④ Power LED**.
@@ -86,7 +89,7 @@ expect; the four above are the ones with behavior worth knowing about.
 
 ## Cores
 
-Set the default in `CORES` → **Manager**. See [downloading and managing
+Set the default in **Cores** → **Manager**. See [downloading and managing
 cores](/guide/cores/downloading/).
 
 :::caution[Needs an in-headset pass]

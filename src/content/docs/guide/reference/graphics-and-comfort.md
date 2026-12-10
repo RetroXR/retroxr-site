@@ -7,9 +7,9 @@ sidebar:
 
 ## Graphics
 
-![The GRAPHICS tab, with Display settings for window mode and resolution, and Quality settings for preset, render scale and anti-aliasing.](../../../../assets/screenshots/menu_graphics.png)
+![The Graphics page: Display settings for window mode, resolution and frame rate cap, Detail settings for anti-aliasing, edge smoothing, shadows and ambient occlusion, and Quality settings for preset, render scale and upscaler.](../../../../assets/screenshots/menu_graphics.png)
 
-Under **`GRAPHICS`**:
+Under **Graphics**:
 
 - **Quality preset**: the single dial to reach for first.
 - **Render scale** and **eye buffer**: resolution, traded against frame rate.
@@ -25,7 +25,7 @@ meant rewriting fragment shaders that the mobile GPU would not accept under vari
 shading.
 
 :::caution[Changing a graphics setting turns it off until you restart]
-On Quest, altering settings in `GRAPHICS` drops foveation for the rest of the session.
+On Quest, altering settings in **Graphics** drops foveation for the rest of the session.
 Restart the app to get it back.
 :::
 
@@ -39,7 +39,7 @@ whether you are short on CPU or GPU, which point at completely different fixes.
 
 ## Comfort
 
-Under **`OPTIONS`**:
+Under **Options**:
 
 - **Slide or teleport** movement.
 - **Snap or smooth** turning, with an adjustable snap angle.

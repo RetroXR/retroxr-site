@@ -14,14 +14,14 @@ once you no longer need it.
 
 ## Opening the menu
 
-Everything starts from the spawn menu.
+Everything starts from the menu.
 
 - **In VR**: **press your left thumbstick in**, like a button. The panel appears in front
   of you, facing wherever you were looking.
 - **On desktop**: press `Tab`.
 
-Along the top are the sections you will use: `SPAWN`, `CORES`, `CONTROLS`, `OPTIONS`,
-`GRAPHICS`, `SCENE`, `NET` and `ABOUT`.
+Down the left is a rail of pages: **Spawn**, **Room**, **Online**, **Cores**, **Mods**,
+**Controls**, **Graphics** and **Options**, with **Activity** and **About** at the foot.
 
 You point at the panel with your controller and pull the **trigger** to click, the same
 way you would use a laser pointer.
@@ -31,7 +31,7 @@ way you would use a laser pointer.
 A **core** is the emulator for one system. RetroXR ships with none, so the first job is
 downloading one.
 
-Open **`CORES`**. You are looking at every system RetroXR knows about, each showing how
+Open **Cores**. You are looking at every system RetroXR knows about, each showing how
 many cores are available for it. Pick a system (the NES is a good first one) and
 download a core for it. Some systems mark one core as *recommended*; take that one unless
 you have a reason not to.
@@ -40,7 +40,7 @@ Downloads happen inside the headset. You do not need a PC for this step.
 
 :::note
 Some systems cannot run without a **BIOS** file that RetroXR is not allowed to distribute,
-and the PlayStation is the usual example. The `CORES` section tells you which files a system
+and the PlayStation is the usual example. The **Cores** page tells you which files a system
 wants and whether each is required or optional. See [BIOS files](/guide/cores/bios/).
 :::
 
@@ -54,11 +54,11 @@ This is its own page, because it is the step people get stuck on:
 
 ## Step 3: Spawn a console and a TV
 
-Back in the menu, open **`SPAWN`**.
+Back in the menu, open **Spawn**.
 
-1. On the **Objects** tab, spawn a **TV**. It appears in front of you, so grab it with
+1. On **Room** → **TVs**, spawn a **TV**. It appears in front of you, so grab it with
    **grip** and put it somewhere you can see.
-2. Still on **Objects**, spawn the **system** you downloaded a core for. Set it on the
+2. On **Systems**, spawn the **system** you downloaded a core for. Set it on the
    floor or a surface.
 
 Both objects are physical. You can pick them up, put them down, and knock them over.
@@ -82,7 +82,7 @@ Full detail, including RF switches and VGA monitors, is on
 
 ## Step 5: Insert a cartridge and hit power
 
-1. Open **`SPAWN`** → **Games** and click your game. It spawns straight into your
+1. Open **Spawn** → **Games** and click your game. It spawns straight into your
    hand.
 2. Push it into the console's slot. It has to go in the right way up.
 3. Press the console's **power** button.
@@ -92,7 +92,7 @@ its own power and volume controls, exactly like the real thing.
 
 ## Step 6: Play
 
-Spawn a controller from **`SPAWN`** → **Controllers** and plug it into one of the
+Spawn a controller from **Spawn** → **Gear** → **Controllers** and plug it into one of the
 console's controller ports. Pick it up and it works.
 
 You can also use a real gamepad, as described in [controllers and

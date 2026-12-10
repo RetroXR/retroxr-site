@@ -51,17 +51,17 @@ sound moves in front of you, so a game can be played like any desktop emulator. 
 
 A few settings only matter without a headset:
 
-- **Mouse Sensitivity**, under `OPTIONS`.
-- **Zoom**, under `OPTIONS`, beside the field of view. Above 1.00× everything is drawn
+- **Mouse Sensitivity**, under **Options**.
+- **Zoom**, under **Options**, beside the field of view. Above 1.00× everything is drawn
   closer, and unlike the field of view it is saved between sessions.
-- **Resolution** of the window, under `GRAPHICS`.
+- **Resolution** of the window, under **Graphics**.
 
 ## Playing a game
 
 When a running system has input focus, the keyboard acts as a retro joypad. The current
-mapping is always visible under the **`CONTROLS`** tab:
+mapping is always visible on the **Controls** page:
 
-![The CONTROLS tab, listing gamepad buttons against their bound keys: D-pad up/down/left/right on W/S/A/D, and face buttons on the numeric keypad.](../../../../assets/screenshots/menu_controls.png)
+![The Controls page for keyboard and mouse: a gamepad drawing with a line from each button to its key, the D-pad on W, A, S and D and the face buttons on the numeric keypad.](../../../../assets/screenshots/menu_controls.png)
 
 | Control | Keys |
 | --- | --- |

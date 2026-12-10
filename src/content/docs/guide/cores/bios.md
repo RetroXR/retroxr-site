@@ -19,16 +19,16 @@ hardware you own.
 
 ## Seeing what a system needs
 
-Open **`CORES`** and go to the **BIOS / Extras** view. Every system is listed with its
+Open **Cores** and go to the **BIOS / Extras** tab. Every system is listed with its
 status at a glance: complete, a count of optional files, or required files missing.
 
-![The BIOS / Extras overview: a grid of systems, each showing its BIOS status as complete, a number of optional files, or required files missing.](../../../../assets/screenshots/cores_bios.png)
+![The BIOS / Extras tab: systems grouped by maker, each tile showing its BIOS status as complete, a number of optional files, or required files missing.](../../../../assets/screenshots/cores_bios.png)
 
 Open one and you get the files themselves, each marked **required** or **optional**, with
 its exact expected filename. The PlayStation entry, for instance, lists `scph5500.bin`,
 `scph5501.bin`, `scph5502.bin` and `psxonpsp660.bin`.
 
-![The BIOS / Extras view for PlayStation, listing the PS1 BIOS files with their required or optional status and per-file download buttons.](../../../../assets/screenshots/cores_bios_psx.png)
+![The BIOS / Extras page for PlayStation: the folder its files go in, the PocketStation's own core with an update available, and the PS1 BIOS files, each marked optional and installed.](../../../../assets/screenshots/cores_bios_psx.png)
 
 This is worth checking *before* you wonder why a game will not start. A missing BIOS
 usually shows up as a console that powers on and does nothing, not as an error.
@@ -77,7 +77,7 @@ libretro/system/dolphin/dolphin-emu/Sys/GC/USA/IPL.bin
 libretro/system/ppsspp/PPSSPP/ppge_atlas.zim
 ```
 
-The BIOS / Extras view shows the exact path it wants. Reproduce it exactly, folders and
+The BIOS / Extras tab shows the exact path it wants. Reproduce it exactly, folders and
 all.
 
 ### Names are case-sensitive on Quest and Linux
@@ -106,7 +106,7 @@ the best route, for two reasons:
 That correction only happens on this path. A file you place by hand is taken exactly as
 you named it.
 
-See [connecting RomM](/guide/connecting/romm/).
+See [connecting RomM](/guide/connecting/connectors/romm/).
 
 ### On Quest: the web file manager
 
@@ -119,7 +119,7 @@ cannot reach it at all.** Do not go hunting for it there.
 The [web file manager](/guide/adding-games/) can. It is the app's own server, so anything
 uploaded through it is owned by the app and stays writable:
 
-1. Turn on **Web File Manager** in `OPTIONS` and open the address it shows.
+1. Turn on **Web File Manager** in **Options** → **File Server** and open the address it shows.
 2. From the root, open **`libretro`**, not `media`.
 3. Open `system`, then the folder named after your core, creating it if it is not there.
 4. Drop the file in.
@@ -131,7 +131,7 @@ the files into the path from the table above with your normal file manager.
 
 ## Extras: one-click support packs
 
-The view is called **BIOS / Extras** because it covers a second, much easier kind of file.
+The tab is called **BIOS / Extras** because it covers a second, much easier kind of file.
 
 Several cores need supporting data that is *not* copyrighted console firmware, such as databases,
 compatibility lists, themes and game data. libretro publishes these as archives, so RetroXR

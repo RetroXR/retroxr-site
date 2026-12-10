@@ -7,12 +7,12 @@ sidebar:
 
 ## The rooms
 
-RetroXR gives you somewhere to put all this. Switch rooms from the **`SCENE`** tab.
+RetroXR gives you somewhere to put all this. Switch rooms from **Room** → **Rooms**.
 
-![The SCENE tab, showing the selectable rooms: Arcade Room, Cozy Den, 90s Bedroom and Test Hallway.](../../../../assets/screenshots/menu_scene.png)
+![The Room page's Rooms tab, showing each room as a picture: the 90s Bedroom, the Starlight Arcade and a living room with a desk by the window.](../../../../assets/screenshots/menu_scene.png)
 
 - **Arcade room**: the default space. It does not come with a table; spawn
-  one from `SPAWN` → `Objects` and put it where you want it.
+  one from **Spawn** → **Room** → **Furniture** and put it where you want it.
 - **Cozy den**: a lounge, with a corner TV stand and somewhere to sit.
 - **Bedroom**: a bedroom with a desk, a bed, bookcases and a wardrobe. Outside the window
   is a 90s street, with swaying trees, the neighbors' lit windows and porch lamps. Its vinyl
@@ -24,9 +24,9 @@ RetroXR gives you somewhere to put all this. Switch rooms from the **`SCENE`** t
 - **Passthrough**: your actual room, in AR, with the hardware placed into it. On Quest it
   can use Meta's room data, so objects know where your furniture is: **furniture mode** by
   default, or the full **room mesh** on a Quest 3. Quest asks for permission the first time
-  you enter passthrough, and the options are on `OPTIONS` → General.
+  you enter passthrough, and the options are on **Options** → **General**.
 
-The `SCENE` tab's room and slot cards show pictures of each room.
+The **Room** page's room and slot cards show pictures of each room.
 
 Rooms have working props: light switches, a pull-cord lamp, a ceiling fan, blinds, string
 lights, and a bin for things you are finished with.
@@ -49,7 +49,7 @@ Say hello on [Discord](https://discord.gg/pgUkRhafca) or open an issue on
 Wiring a console to a TV, plugging in a controller and setting it all out takes a few
 minutes, and you should only have to do it once.
 
-The **`SCENE`** tab saves the whole arrangement into a slot and restores it later. That
+The **Room** page saves the whole arrangement into a slot and restores it later. That
 covers every object, where it is, and what is plugged into what.
 
 Save slots are **per room**, so a layout saved in the den does not appear in the bedroom's
@@ -85,6 +85,6 @@ off rather than in an empty room.
 
 :::caution[Needs an in-headset pass]
 The room list and the save/restore model are read from the code. The exact controls on the
-`SCENE` tab (slot naming, how many slots, and the autosave toggle's location) have not
+**Room** page (slot naming, how many slots, and the autosave toggle's location) have not
 been checked against a running build.
 :::

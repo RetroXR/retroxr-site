@@ -22,9 +22,9 @@ to whoever does not have them.
 
 ## Using it
 
-Open the **`NET`** tab. One person hosts; the others enter that machine's address to join.
+Open **Online**, on its **Session** tab. One person hosts; the others enter that machine's address to join.
 
-![The NET tab: a Multiplayer (LAN) panel with a player name field, a Host Game button, and a host IP field with an on-screen numeric keypad.](../../../../assets/screenshots/menu_net.png)
+![The Online page's Session tab: a Multiplayer panel with a player name field, Host Online and Host on LAN buttons, and a room code field above an on-screen keyboard.](../../../../assets/screenshots/menu_net.png)
 
 Both machines need to be able to reach each other on the network. Across the internet that
 means port forwarding, with all the usual difficulty that implies.

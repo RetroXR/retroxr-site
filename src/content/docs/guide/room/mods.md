@@ -12,7 +12,7 @@ or replace something RetroXR ships. They are published on
 
 ## Installing a mod
 
-Open the menu's **MODS** tab.
+Open **Mods** in the menu.
 
 1. The first time, it shows **mod.io's terms**. Nothing is asked of mod.io until you agree
    to them.
@@ -37,10 +37,11 @@ Installed mods show their version on a line under the name.
 
 ## Using what a mod adds
 
-- **Props**: every labeled prop in an enabled mod is listed on `SPAWN` → **Objects**.
+- **Props**: every labeled prop in an enabled mod is listed on **Spawn** → **Room** → **Objects**, or on **Furniture** or **Electronics**
+  if the mod files it there.
 - **Platforms**: a mod platform gets a tile under **Games**, running on one of the game's
   cores, and can declare its own BIOS files.
-- **Rooms**: a mod room's card on the `SCENE` tab shows its pack's thumbnail.
+- **Rooms**: a mod room's card on **Room** → **Rooms** shows its pack's thumbnail.
 
 ## Mods and netplay
 
@@ -80,7 +81,7 @@ A mod is one file, normally a `.zip`. You can also drop it in the mods folder yo
 | Linux / macOS | `~/retroxr/mods/` |
 | Quest | `mods/` in the app's data folder (`/sdcard/Android/data/com.xenu.retroxr/files/mods/`) |
 
-Then open **MODS → Installed**, enable it, and press **Apply now**. A file you copy in by hand
+Then open **Mods** → **Installed**, enable it, and press **Apply now**. A file you copy in by hand
 has been through RetroXR's own checks, but not mod.io's scan.
 
 ## When a mod stops working

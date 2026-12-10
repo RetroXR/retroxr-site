@@ -1,0 +1,97 @@
+---
+title: Kavita
+description: Read comics, manga, PDFs and EPUBs from your own Kavita server, streamed page by page onto books you hold.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
+import kavitaOptions from '../../../../../assets/connectors/menu_options_kavita.png';
+
+[Kavita](https://www.kavitareader.com) is a self-hosted reading server for comics, manga and
+books. Connected, its libraries appear on the **Books** tab beside the files on the device,
+and a book you pick drops into your hand like any other.
+
+## Connecting
+
+<Steps>
+
+1. **In Kavita, open Preferences → Clients.** Copy either the **Auth Key** or the
+   **OPDS URL**. The OPDS URL ends in the key, so it carries both the server address and the
+   key in one paste.
+
+2. **In RetroXR**, open **Options** → **Connectors** → **Kavita** and turn on **Enable Kavita
+   library**.
+
+3. **Paste into Server or OPDS URL.** An OPDS URL fills in the server and the Auth Key at
+   once. Otherwise type the server address and paste the key into **Auth Key**. A server
+   under a sub-path (`https://example.com/kavita`) works.
+
+4. **Press Test connection.** It reports how many libraries the key can see.
+
+   <Image src={kavitaOptions} alt="The Kavita tab under Options, Connectors: the Enable Kavita library switch, the Server or OPDS URL field with a warning about unencrypted http, Sign in with set to Username + password, Username and Password fields, a Sign in button and the hint about where to find an Auth Key." />
+
+</Steps>
+
+### Signing in with a password instead
+
+Set **Sign in with** to **Username + password**, fill both in and press **Sign in**.
+RetroXR signs in once, keeps the Auth Key Kavita hands back and clears the password. The
+password is never saved.
+
+<Aside type="caution" title="Download permission">
+	The Kavita account RetroXR signs in as needs **download** permission. Check it on the
+	user in Kavita's server settings.
+</Aside>
+
+## Browsing
+
+Open **Spawn** → **Media** → **Books** and pick the **Kavita** chip. It goes libraries, then series,
+then books, and each chapter is its own book (labeled like *Volume 2 · Chapter 3*).
+
+- **Search Kavita…** searches the whole server.
+- **Filter series…** and **Filter books…** narrow the page you are on.
+- Every level can show as tiles with covers or as a list.
+
+Reading direction follows Kavita. A reading profile on the series wins, then one on the
+library, then your default profile. Without one, a library of the **Manga** type reads right
+to left.
+
+## What it can open
+
+| Format | How it opens |
+| --- | --- |
+| **CBZ**, **PDF** | Streamed page by page, so it opens without waiting for the whole file |
+| **CBR**, **CB7**, **CBT** | Streamed the same way. Keeping a copy saves it as a CBZ |
+| **EPUB** | Downloaded first, then opened |
+
+Anything else in the library is hidden. If a series holds nothing RetroXR can open, it says
+so. A page stored as GIF or AVIF is skipped.
+
+### Keeping a copy
+
+A book that streams has a download button: **Keep a copy on this device**. Kept books, and
+the covers you have browsed, count against **Download budget (GB)** (5 GB to start). When
+the budget is full, the books you opened least recently go first. A book that is open in
+the room is never cleared.
+
+## Known limits
+
+- **Reading progress stays on the headset.** Pages you read are not marked as read on the
+  Kavita server.
+- **No QR pairing.** Paste the OPDS URL or a key, or sign in with a password.
+- **An HTTP address works, with a warning**, since the key, and any password you sign in
+  with, are sent unencrypted.
+- **Single sign-on accounts** cannot use the password sign-in. Copy an Auth Key from
+  Preferences → Clients instead.
+- Several wrong passwords in a row can lock the account on the Kavita side.
+
+## If it will not connect
+
+| Message | What to do |
+| --- | --- |
+| *the Auth Key was refused* | Copy the key again from Preferences → Clients |
+| *the server redirected* | Use the address Kavita really answers on, with the right `http` or `https` |
+| *This Auth Key can see no libraries.* | Give that Kavita user access to a library |
+| *Kavita signed in but gave no Auth Key* | Copy a key from Preferences → Clients and use that |
