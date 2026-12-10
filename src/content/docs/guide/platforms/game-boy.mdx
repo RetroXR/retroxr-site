@@ -3,7 +3,14 @@ title: Game Boy and Game Boy Color
 description: "The original Game Boy and the Game Boy Color: two machines, two folders, the green screen and the Color's palettes, cartridges in the right plastic, link leads and infrared."
 ---
 
-import { Aside } from '@astrojs/starlight/components';
+import { Aside, Steps } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
+import ModelFrom from '../../../../components/ModelFrom.astro';
+import Turntable from '../../../../components/Turntable.astro';
+import dmg01Poster from '../../../../assets/gb/dmg01_poster.png';
+import gbcAtomicPoster from '../../../../assets/gb/gbc_atomic_purple_poster.png';
+import dmg07Poster from '../../../../assets/gb/dmg07_poster.png';
+import gbcLineup from '../../../../assets/gb/gbc_lineup.png';
 
 RetroXR treats the **Game Boy** and the **Game Boy Color** as two machines, not one with a
 setting. Each has its own tile in the spawn menu and its own folder:
@@ -13,15 +20,43 @@ roms/gb/     original Game Boy games (.gb)
 roms/gbc/    Game Boy Color games (.gbc)
 ```
 
-Both are still clean **procedural stand-ins** rather than modeled shells. See
-[contributing](/contributing/) if you would like to change that.
+Out of the box both are clean **procedural stand-ins**. The **Game Boy and Game Boy Color**
+pack on mod.io dresses them as the real handhelds.
+
+<Turntable
+	src="/video/gb/dmg01.mp4"
+	poster={dmg01Poster}
+	alt="The original Game Boy rotating: the gray brick with its green screen, the D-pad, A and B, SELECT and START, and the speaker grille in the corner."
+	caption="The original Game Boy, the DMG-01."
+	pack="Game Boy and Game Boy Color"
+/>
+
+<Turntable
+	src="/video/gb/gbc_atomic_purple.mp4"
+	poster={gbcAtomicPoster}
+	alt="An Atomic Purple Game Boy Color rotating: a translucent purple shell with its circuit board, speaker and battery bay visible through the plastic."
+	caption="The Game Boy Color in Atomic Purple. The board shows through the clear shell."
+	pack="Game Boy and Game Boy Color"
+/>
+
+### Every Game Boy Color
+
+The Game Boy Color came in thirty-five colors: the six solid colors of 1998, the clear ones
+such as Atomic Purple, and the special editions. With the pack installed, **hold** the Game
+Boy Color's row on its card to pick one, the way you pick a cartridge's color. A plain press
+spawns teal.
+
+<Image src={gbcLineup} alt="Six Game Boy Colors side by side, facing forward: Berry, Grape, Kiwi, Dandelion, Teal and the clear Atomic Purple." />
+<ModelFrom pack="Game Boy and Game Boy Color" />
 
 Two accessories have pages of their own:
 
 - **[Game Boy Camera](/guide/platforms/game-boy-camera/)**: a cartridge with a lens on top
   that photographs the room you are standing in.
-- **[Game Boy Printer](/guide/platforms/game-boy-printer/)**: prints from any game that
-  supports it, onto paper you tear off and keep.
+- **[Game Boy Printer](/guide/platforms/game-boy-printer/)**: a little thermal printer on a
+  link lead. Pokémon's Pokédex, Link's Awakening DX's photo album, Super Mario Bros. Deluxe
+  and the Camera all print to it, and the paper feeds out line by line as the game prints,
+  onto a strip you tear off and keep as an image.
 
 ## Which machine a game runs as
 
@@ -90,14 +125,37 @@ for how leads work in general.
 
 ## Four players: the DMG-07
 
+<Turntable
+	src="/video/gb/dmg07.mp4"
+	poster={dmg07Poster}
+	alt="The DMG-07 4 Player Adapter rotating: a light gray rounded square with a round label on top, a link socket in the middle of three sides and player 1's lead coming out of the back."
+	caption="The DMG-07. Player 1's lead comes out of the back; players 2, 3 and 4 plug into the other three sides."
+	pack="Game Boy and Game Boy Color"
+/>
+
 The **DMG-07 4 Player Adapter** is for the handful of games that link four Game Boys at
 once. It is both a core and an object in the room, so download it first
 from **Cores** → **BIOS / Extras**, under **Game Boy**. Until you do, its spawn row says the
 core is missing.
 
-Plug up to four Game Boys into it. They can be on **Gambatte** or **mGBA**. The adapter is
-powered while **player 1's plug** is in a Game Boy, as the real one drew its power from
-player 1.
+<Steps>
+
+1. **Spawn the adapter** from the Game Boy's or Game Boy Color's card.
+
+2. **Plug player 1's lead into the first Game Boy.** The lead is fixed to the back of the
+   adapter, and the adapter only switches on while it is in a Game Boy, as the real one
+   drew its power from player 1.
+
+3. **Run a link cable from each other Game Boy** into the socket on the adapter's left
+   (player 2), front (player 3) or right (player 4).
+
+4. **Start the game on every Game Boy** and choose its multiplayer mode.
+
+</Steps>
+
+The Game Boys can be on **Gambatte** or **mGBA**. Four players racing in *Wave Race* has been
+played through end to end this way, each Game Boy seeing its own player in the entry list and
+the menus moving in step on all four. The adapter does not work in netplay.
 
 ## Infrared, on the Game Boy Color
 

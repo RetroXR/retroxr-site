@@ -4,6 +4,13 @@ description: The Super Nintendo and Super Famicom in RetroXR, and the two Super 
 ---
 
 import { Aside } from '@astrojs/starlight/components';
+import { Image } from 'astro:assets';
+import Turntable from '../../../../components/Turntable.astro';
+import ModelFrom from '../../../../components/ModelFrom.astro';
+import naPoster from '../../../../assets/snes/console_na_poster.png';
+import sfcPoster from '../../../../assets/snes/console_sfc_poster.png';
+import palPoster from '../../../../assets/snes/console_pal_poster.png';
+import cartRegions from '../../../../assets/snes/cart_regions.png';
 
 The Super Nintendo, known as the Super Famicom in Japan, takes cartridges from your
 `roms/snes` folder and plays them like any other console here. What makes it worth a
@@ -18,10 +25,39 @@ cartridges, and each turns the machine into something else:
 - The **Sufami Turbo**, which takes two small cartridges at once. See
   [Sufami Turbo](/guide/platforms/sufami-turbo/).
 
-<Aside type="note" title="The console wears a stand-in">
-	The Super Nintendo has no modeled shell yet, so it spawns as the procedural box. The
-	adapters, their slots and their cartridges are all real objects regardless.
-</Aside>
+## One console, three markets
+
+Out of the box the Super Nintendo spawns as a procedural box. The **Super Nintendo and Super
+Famicom** pack on mod.io gives it the real consoles, in the shape each market got.
+
+<Turntable
+	src="/video/snes/console_na.mp4"
+	poster={naPoster}
+	alt="The North American Super Nintendo rotating: a boxy gray console with purple switches and a cartridge slot with a hinged flap."
+	caption="The Super Nintendo as sold in North America: boxy, with purple sliders."
+	pack="Super Nintendo and Super Famicom"
+/>
+
+<Turntable
+	src="/video/snes/console_sfc.mp4"
+	poster={sfcPoster}
+	alt="The Super Famicom rotating: a rounded light gray console with its POWER and RESET switches and eject lever on top."
+	caption="The Super Famicom, Japan's console, with its rounded case."
+	pack="Super Nintendo and Super Famicom"
+/>
+
+<Turntable
+	src="/video/snes/console_pal.mp4"
+	poster={palPoster}
+	alt="The PAL Super Nintendo rotating: the rounded Super Famicom case with the European printing."
+	caption="The PAL Super Nintendo: the Super Famicom's case with Europe's and Australia's printing."
+	pack="Super Nintendo and Super Famicom"
+/>
+
+The North American console is its own row on the Super Nintendo's card. The other is the
+**Super Famicom** row: press it for the Japanese console, or **hold it** for a second to
+pick the market: Japan, the United Kingdom and Australia, France, or Germany and
+Scandinavia.
 
 ## Cartridges
 
@@ -34,6 +70,9 @@ A cartridge is a modeled shell, and it is the right one for the game:
   cartridge's rear sticker is still the Japanese one for now.)
 - **Colored runs**, such as DOOM, Killer Instinct and Maximum Carnage, come out in their color.
 - The label is your scraped label art, if the scraper found one.
+
+<Image src={cartRegions} alt="Three Super Nintendo cartridges side by side: the North American Type A with its deep locking notch, the later Type B with its sloped recess, and the rounded Super Famicom and PAL cartridge." />
+<ModelFrom pack="Super Nintendo and Super Famicom" />
 
 Which shape to use is worked out from the game's **scraped region**, so a game that has
 never been scraped has nothing to go on and spawns as the procedural box. Scrape it (see

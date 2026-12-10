@@ -4,6 +4,8 @@ description: The Game Boy Printer on a real link lead, with paper that feeds out
 ---
 
 import { Aside, Steps } from '@astrojs/starlight/components';
+import Turntable from '../../../../components/Turntable.astro';
+import printerPoster from '../../../../assets/gb/printer_poster.png';
 
 The Game Boy Printer was a little thermal printer on the end of a link lead, and a
 surprising number of games could use it: the [Game Boy Camera](/guide/platforms/game-boy-camera/)
@@ -13,6 +15,14 @@ Deluxe's calendars and cards, and more.
 In RetroXR it is in the room. The game sends the picture down the cable exactly as
 it did to the hardware, the **paper feeds out of the slot line by line** as it prints, and
 when you **tear it off** you are holding the print, and it is saved as an image file.
+
+<Turntable
+	src="/video/gb/printer.mp4"
+	poster={printerPoster}
+	alt="The Game Boy Printer rotating: a small light gray printer with a smoked lid over the paper roll, the paper slot across its front, the red FEED button and the power switch, and its battery bay underneath."
+	caption="The Game Boy Printer. Paper comes out of the slot under the smoked lid."
+	pack="Game Boy and Game Boy Color"
+/>
 
 ## Setting it up
 

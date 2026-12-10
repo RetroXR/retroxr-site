@@ -98,6 +98,7 @@ export default defineConfig({
 					label: 'Platforms',
 					items: [
 						'guide/platforms/wii',
+						'guide/platforms/wii-u',
 						'guide/platforms/nes',
 						{
 							label: 'Super Nintendo',

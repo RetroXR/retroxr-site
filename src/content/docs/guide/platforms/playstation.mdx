@@ -14,6 +14,9 @@ import dualshockPoster from '../../../../assets/ps1/dualshock_poster.png';
 import cardPoster from '../../../../assets/ps1/memory_card_poster.png';
 import cardAnnotated from '../../../../assets/ps1/memory_card_annotated.png';
 import biosPsx from '../../../../assets/screenshots/cores_bios_psx.png';
+import pocketPoster from '../../../../assets/ps1/pocketstation_poster.png';
+import pocketSaves from '../../../../assets/ps1/pocketstation_saves.png';
+import pocketRunning from '../../../../assets/ps1/pocketstation_running.png';
 import RommMark from '../../../../components/RommMark.astro';
 
 The PlayStation is the platform that best shows what RetroXR does with saves. Your save is
@@ -165,17 +168,71 @@ The card panel shows Japanese save titles properly.
 
 ## The PocketStation
 
-Spawned from the PlayStation's card: Sony's **PocketStation**, a
-memory card that is also a tiny handheld, built from Sony's own measurements.
+<Turntable
+	src="/video/ps1/pocketstation.mp4"
+	poster={pocketPoster}
+	alt="The PocketStation rotating: a small white handheld with a square screen, four direction buttons and a round action button on its face, and a speaker grille and battery cover on its back."
+	caption="The PocketStation, Sony's memory card that is also a handheld. Its cover swings open to go into a card slot."
+	pack="PlayStation"
+/>
 
-- **On its own**, out of the console, it runs on the **Pokket** core. Anything you save on
-  it goes back to its card.
-- **Docked in a PlayStation** running PCSX ReARMed in RetroXR's own build, it is a
-  real PocketStation as far as the game is concerned. Games can download their minigames
-  to it, the docked unit's screen is shown, and its state is kept in savestates.
+Sony's **PocketStation** (SCPH-4000, Japan, 1999) is a memory card with a tiny computer in
+it: a 32 × 32 screen, five buttons, a speaker and a clock. A game copies a minigame onto it,
+you pull it out and play on the go, and when you plug it back in, the game reads what you
+did. In RetroXR it is all three things: a card, a handheld and an accessory.
 
-It needs the PocketStation's own firmware, `pocketstation.bin`, in `system/pokket/`. See
-[BIOS files](/guide/cores/bios/).
+Spawn one from the PlayStation's card. It comes with a fresh, formatted card of its own.
+
+### As a memory card
+
+It is a full 15-block PS1 card: push it into either card slot (its cover swings open as it
+goes in) and games save to it like any other card. Its saves are listed in its menu, renamed,
+deleted and backed up to RomM exactly as on the [memory cards](#memory-cards) above.
+
+### Getting a minigame onto it
+
+The minigame comes from the PlayStation game. A game that has one offers it from its own
+menus, often in its extras or its save screen, and writes it to the card like a save.
+*Crash Bandicoot 3* (Japan), for one, puts **Dokodemo Crash-kun** on the card from its
+title menu's extras, and it does so even onto an ordinary card.
+
+### Playing it
+
+<Image src={pocketSaves} alt="The PocketStation's menu on its Saves tab: POCKETSTATION 1, 13 of 15 blocks used, a Crash Bandicoot 3 save and the Dokodemo Crash-kun minigame, which has a green Play button beside it." />
+
+Take it out of the console and open its menu. Saves that are PocketStation minigames have a
+**Play** button: press it and the unit switches on at its own menu, as the real one did, with
+the clock and the minigames on the card to choose from. Pick the minigame with the direction
+buttons and press action. The **Games** tab does the same from the card itself, and also
+lists any PocketStation files in `roms/pocketstation/` (`.mcs`, `.pss`, `.gme`, `.mcr`,
+`.mcd` or `.bin`), which run without touching the card.
+
+<Image src={pocketRunning} alt="The PocketStation's menu while it runs: Playing POCKETSTATION 1, on the card's own screen, with a note that progress goes back to the card when it stops, and a stop button." />
+
+- **Controls.** Press its buttons with a fingertip, or hold it and use the controller: the
+  stick is the four direction buttons and A or X is the action button. On desktop, Scroll
+  Lock captures the keyboard for it.
+- **Progress goes back on the card** when it stops, so the game finds it next time. If the
+  card was changed meanwhile, by a console or a RomM restore, RetroXR merges the two save by
+  save rather than overwriting either.
+- **It runs on the Pokket core**, and needs the PocketStation's firmware, `pocketstation.bin`,
+  in `system/pokket/`. Both are on the PlayStation's **Cores** → **BIOS / Extras** page. See
+  [BIOS files](/guide/cores/bios/).
+- **It does not run while it is in a console.** Pull it out first.
+
+### Docked in a PlayStation
+
+Seated in a PlayStation running PCSX ReARMed, in RetroXR's own build, it is a real
+PocketStation as far as the game is concerned, not just a card. Some games, such as the
+Japanese *Spyro* games, only offer their PocketStation content when they can talk to the unit
+itself, and a docked one answers them.
+
+### Not yet
+
+- **Two PocketStations talking by infrared.**
+- **The clock and a running minigame** do not cross between the console and the handheld:
+  a unit you pull out starts from its own menu.
+- **Netplay.**
 
 ## Discs
 

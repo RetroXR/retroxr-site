@@ -1,21 +1,83 @@
 ---
 title: PlayStation 2
-description: "The PlayStation 2: its BIOS, memory cards with a save viewer that shows each game's 3-D icon, the GunCon 2, and linking consoles over i.LINK or a LAN."
+description: "The PlayStation 2: its BIOS, memory cards with a save viewer that shows each game's 3-D icon, the GunCon 2, the EyeToy, and linking consoles over i.LINK or a LAN."
 ---
 
 import { Aside, Steps } from '@astrojs/starlight/components';
+import Turntable from '../../../../components/Turntable.astro';
+import { Image } from 'astro:assets';
+import cardPanel from '../../../../assets/ps2/memory_card_panel.png';
+import eyeToyPoster from '../../../../assets/ps2/eyetoy_poster.png';
+import consolePoster from '../../../../assets/ps2/console_poster.png';
+import oceanPoster from '../../../../assets/ps2/ocean_blue_poster.png';
+import slimPoster from '../../../../assets/ps2/slim_poster.png';
+import ds2Poster from '../../../../assets/ps2/dualshock2_poster.png';
+import ds2CrystalPoster from '../../../../assets/ps2/dualshock2_crystal_poster.png';
 
 The PlayStation 2 plays discs from `roms/ps2/` on **LRPS2**, a PCSX2-derived core. RetroXR
 downloads its own build of it, which adds the console's i.LINK port and network adapter.
 It is a heavy machine to emulate: it runs best on a PC, and a standalone headset will
 struggle with many games.
 
-On **Quest** the PS2 tile hides PCSX2 and recommends **Play!** instead, and the
-Quest-only **ARMSX2** core is offered too.
+On **Quest**, where LRPS2 has no build, the PS2 runs on **ARMSX2**, the PCSX2 fork built for
+ARM64 headsets. It is the recommended core there. RetroXR's build of **Play!**, another PS2
+core, can be downloaded on every platform too.
 
 Out of the box the console is a procedural stand-in; modeled PS2 shells are published as
 [mods](/guide/room/mods/). A **vertical stand** can be spawned for it, and the
 **PlayStation 2 Multitap** gives a controller port four players.
+
+## The consoles and their colors
+
+<Turntable
+	src="/video/ps2/console.mp4"
+	poster={consolePoster}
+	alt="The original PlayStation 2 in black rotating: the ridged front with its disc tray, two controller ports and two memory card slots, and the vents and ports on the back."
+	caption="The original PlayStation 2, the SCPH-50000 shell, in black."
+	pack="PlayStation 2"
+/>
+
+<Turntable
+	src="/video/ps2/ocean_blue.mp4"
+	poster={oceanPoster}
+	alt="The Ocean Blue PlayStation 2 rotating: the same ridged console in deep translucent blue, light catching in the plastic."
+	caption="Ocean Blue, one of the translucent editions of the earlier shell."
+	pack="PlayStation 2"
+/>
+
+<Turntable
+	src="/video/ps2/slim.mp4"
+	poster={slimPoster}
+	alt="The slim PlayStation 2 rotating: a thin black console with a flip-up disc lid, its ports along the front and back."
+	caption="The slim PlayStation 2 of 2007. With the pack installed it is a second row on the card, beside the original."
+	pack="PlayStation 2"
+/>
+
+With the pack installed, the PlayStation 2's row on its card can be **held** to pick a
+color, as a cartridge can: every color each shell was sold in, from the Snow White and
+Ocean Blue of the earlier consoles to the Satin Silver, Aqua and Sakura of the later ones.
+A plain press spawns the black console.
+
+### The DualShock 2
+
+<Turntable
+	src="/video/ps2/dualshock2.mp4"
+	poster={ds2Poster}
+	alt="The black DualShock 2 rotating: two analog sticks, the D-pad and the four face buttons, and the shoulder buttons along its top edge."
+	caption="The DualShock 2 in black."
+	pack="PlayStation 2"
+/>
+
+<Turntable
+	src="/video/ps2/dualshock2_crystal.mp4"
+	poster={ds2CrystalPoster}
+	alt="The Crystal DualShock 2 rotating: a clear controller with its circuit board, motors and rubber contacts visible through the shell."
+	caption="Crystal, the clear DualShock 2. The board and both rumble motors show through."
+	pack="PlayStation 2"
+/>
+
+The DualShock 2 comes in its colors the same way: hold its row to pick one, from the ones
+Sony sold on their own to the ones that only came with a console.
 
 ## The BIOS is required
 
@@ -39,6 +101,8 @@ Point at a card and open its menu to see what is on it. The save viewer lists ea
 save with **its own 3-D icon**, the way the PS2's browser showed it. The
 icons are the models the games themselves stored on the card, not pictures.
 
+<Image src={cardPanel} alt="A PlayStation 2 memory card's menu: its name, MEMORY CARD 1, 78 of 7998 KB used and two saves, the console's system configuration and a Time Crisis 2 save whose 3-D icon is a pair of light guns, each with a delete button." />
+
 Each card is an ordinary 8 MB `.ps2` image, the format PCSX2 and every PS2 card tool on a
 PC uses, kept at:
 
@@ -57,6 +121,68 @@ The PS2 has two **USB sockets** on its front, and light-gun games work
 through them: the **GunCon 2** plugs into a USB socket, not a controller port. USB socket 1
 is player 1's gun and socket 2 is player 2's, and the pad in the matching controller port
 keeps working alongside it. See [light guns](/guide/playing/light-guns/).
+
+## The EyeToy
+
+<Turntable
+	src="/video/ps2/eyetoy.mp4"
+	poster={eyeToyPoster}
+	alt="The EyeToy rotating: a small black camera with a ridged head and a round lens on the front, held in a yoke on a flat foot, its USB lead coming out of the back."
+	caption="The EyeToy. The head tilts in its yoke so you can aim it."
+	pack="PlayStation 2"
+/>
+
+Sony's USB camera put you in the game: you waved your arms at the TV and the game watched
+through the EyeToy. In RetroXR the EyeToy is a camera in the room, and what it films is the
+room in front of it, you included.
+
+<Steps>
+
+1. **Spawn an EyeToy** from the PlayStation 2's card in **Spawn** → **Systems**. It is
+   listed as **EyeToy USB Camera**.
+
+2. **Stand it on or near the TV**, facing where you will play.
+
+3. **Aim it.** Hold the **trigger** on the head and tilt it up or down. Grab the camera
+   itself to move it.
+
+4. **Plug its USB lead** into either of the two **USB sockets** on the console's front.
+
+5. **Start an EyeToy game.** When the game switches the camera on, the EyeToy's light comes
+   on and the game shows what the lens sees.
+
+</Steps>
+
+**Play by moving.** The game sees whatever moves in front of the lens, so wave your hands
+where it draws its buttons. *EyeToy: Play* and *EyeToy: Play 2* have both been played start
+to finish this way, menus included. Mind what else is in view: the game mirrors the picture,
+as the real one did, and something else moving in the frame can press a button too.
+
+Some more things to know:
+
+- **Plugging in while a game runs works.** The camera is connected to the emulated USB port
+  as soon as its plug goes in, and disconnected when it comes out.
+- **It does not take a player's place.** The EyeToy sends no buttons, so the pad in the
+  matching controller port keeps working, and a GunCon 2 in the other socket is unaffected.
+- **One picture at a time.** With an EyeToy in each socket, the game sees two cameras but
+  both show the picture from the one in socket 1.
+- **The first frame is black**, as it was from the real camera, and the picture appears a
+  moment later.
+
+<Aside type="caution" title="PC only for now">
+	The EyeToy needs **LRPS2**, in the build RetroXR downloads. On Quest the PlayStation 2
+	runs on a different core whose EyeToy support is not released yet, so the camera can be
+	plugged in but the game finds no EyeToy.
+</Aside>
+
+### Limits
+
+- **No microphone.** The real EyeToy had one, and games that listen for your voice get
+  silence.
+- **No netplay with an EyeToy plugged in.** Each player's camera would film a different
+  room, so a session refuses a console with one attached and says why.
+- **The room is what it sees**, as RetroXR draws it. Only *EyeToy: Play* and *EyeToy: Play 2*
+  have been tried so far, so other EyeToy games may need more testing.
 
 ## Linking consoles
 

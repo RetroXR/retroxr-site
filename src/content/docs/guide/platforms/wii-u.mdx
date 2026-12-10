@@ -1,0 +1,208 @@
+---
+title: Wii U
+description: Set up a Wii U with a GamePad that shows its own screen in your hands, takes your fingertip or its stylus, and plays its own sound.
+sidebar:
+  order: 2
+---
+
+import { Steps, Aside } from '@astrojs/starlight/components';
+import Turntable from '../../../../components/Turntable.astro';
+import consolePoster from '../../../../assets/wiiu/console_poster.png';
+import gamepadPoster from '../../../../assets/wiiu/gamepad_poster.png';
+import cradlePoster from '../../../../assets/wiiu/cradle_poster.png';
+import proPoster from '../../../../assets/wiiu/pro_controller_poster.png';
+
+The Wii U was built around a second screen you hold. In RetroXR that is literal: the
+GamePad is a tablet in your hands showing its own picture, while the television shows the
+other one. You touch its screen with a fingertip or draw on it with the stylus, tilt it to
+aim, and hear its speaker from the pad itself.
+
+<Turntable
+	src="/video/wiiu/console.mp4"
+	poster={consolePoster}
+	alt="The Wii U console rotating: a long white box with a disc slot and small buttons on the front, and the power inlet, AV Multi Out, HDMI Out, sensor bar socket and USB ports on the back."
+	caption="The Wii U. HDMI and the Wii's AV Multi Out on the back, the disc slot and SYNC on the front."
+	pack="Wii U"
+/>
+
+The Wii U runs on **parallel-gx2**, libretro's Wii U core, in RetroXR's own build. It sends
+the TV picture and the GamePad picture separately, which is what lets each screen show only
+its own. Download it from **Cores** → **Download**, where it is the recommended core.
+
+## Games
+
+A Wii U game goes in `roms/wiiu/` as the **folder** its dump came in: the encrypted `.app`
+and `.h3` files beside `title.tmd`, `title.tik` and `title.cert`. Each folder is one game in
+the menu, named after the folder. Dumps in this form need no keys.
+
+- **Updates and DLC** go in `libretro/system/parallel_gx2/Cemu/titles/`, where the core
+  finds them by title ID.
+- **A `.wud` or `.wux` disc image** needs your console's keys in
+  `libretro/system/parallel_gx2/Cemu/keys.txt`.
+- **Saves** live in `libretro/save/parallel_gx2/Cemu/mlc01/`, the core's own copy of the
+  console's storage.
+
+See [the libretro folder](/guide/cores/libretro-folder/) for where `libretro/` is on each
+platform.
+
+## Setting one up
+
+<Steps>
+
+1. **Spawn a Wii U** from **Spawn** → **Systems**, and a **TV** from **Spawn** → **Room** →
+   **TVs**.
+
+2. **Power it.** Plug its AC adapter into the console's power inlet. See
+   [power](/guide/room/power/).
+
+3. **Connect the picture.** Both leads are on the Wii U's card. Either run the **HDMI
+   Cable** from **HDMI OUT** to the set's HDMI IN, which carries picture and sound on one
+   plug, or plug the **Wii Composite Cable** into **AV MULTI OUT**, the same socket the Wii
+   has. See [plugging things in](/guide/playing/plugging-in/).
+
+4. **Spawn a GamePad** from the Wii U's card.
+
+5. **Pair it.** Press **SYNC** on the front of the console, then **SYNC** on the GamePad.
+   Every Wii U controller is wireless, so there are no ports to plug into: pairing is what
+   gives a pad its player number.
+
+6. **Put a game in** and press POWER, on the console or on the GamePad.
+
+</Steps>
+
+The GamePad is always player 1. A Pro Controller or a Wii Remote paired after it takes the
+next free player, 2 to 4.
+
+## The GamePad
+
+<Turntable
+	src="/video/wiiu/gamepad.mp4"
+	poster={gamepadPoster}
+	alt="The Wii U GamePad rotating: a wide white tablet with a screen in the middle, a stick and D-pad on the left, a stick and four face buttons on the right, and grips and shoulder buttons on the back."
+	caption="The GamePad. Its screen shows the GamePad's own picture, never the TV's."
+	pack="Wii U"
+/>
+
+- **Its own screen.** Once a game is running, the GamePad shows the picture a real GamePad
+  would, and the TV shows the TV's.
+- **Touch.** Reach out and touch the screen with a fingertip. Each touch arrives where you
+  touched, and your hand gives a light tick.
+- **The stylus.** It sits in its silo in the top edge. Pull it out and write or tap with its
+  tip, and let go of it near the silo to put it back.
+- **Motion.** Tilt and turn the pad and the game sees it, slow turns included, so aiming
+  with the GamePad and games that use it as a viewfinder work as they did. Hold it upright,
+  facing the TV, as the real thing expects.
+- **Its speaker.** The GamePad's sound plays from the pad, in stereo from its two speaker
+  grilles, and carries on even if the TV is switched to another input.
+- **POWER and HOME.** POWER on the pad switches the console on. Switching it off takes a
+  long hold, so putting the pad down on its face cannot end a game. HOME is pressed with a
+  fingertip, and what it does is up to the game.
+
+<Aside type="tip" title="How close a fingertip has to be">
+	The Wii U's own menu has a **Touch Screen** section on its **System** tab, the same one a
+	DS has: how close to the glass a fingertip touches, how far away it lifts off, and how
+	strong the tick in your hand is. The GamePad's own menu shows the same settings for the
+	console it is paired with.
+</Aside>
+
+### Charging cradle
+
+<Turntable
+	src="/video/wiiu/cradle.mp4"
+	poster={cradlePoster}
+	alt="The GamePad standing in its black charging cradle, leaning back slightly with its screen facing forward, rotating to show the cradle's base and back."
+	caption="The GamePad in its charging cradle, leaning back with its screen forward."
+	pack="Wii U"
+/>
+
+Spawn the cradle from the Wii U's card and stand the GamePad in it on its bottom edge,
+screen forward. Plug the GamePad AC adapter, from **Spawn** → **Gear** → **Power**, into the
+back of the cradle, or straight into the top of the GamePad, and its
+orange charging lamp comes on. No battery runs down in RetroXR, so the GamePad works either
+way. The cradle remembers the pad standing in it when you save the room.
+
+## Pro Controller and Wii Remotes
+
+<Turntable
+	src="/video/wiiu/pro_controller.mp4"
+	poster={proPoster}
+	alt="The Wii U Pro Controller rotating: a black controller with two sticks, a D-pad and four face buttons, and L, R, ZL and ZR on its shoulders."
+	caption="The Pro Controller. It lights the lamp for the player it paired as."
+	pack="Wii U"
+/>
+
+The **Pro Controller** pairs the same way, with SYNC on the console and then on the pad,
+and lights its player lamp.
+
+**Wii Remotes** work on a Wii U as on a [Wii](/guide/platforms/wii/): pair one over SYNC,
+stand a sensor bar on the television, and point. Motion, MotionPlus and the Nunchuk all
+reach the game. HOME on a remote is its HOME button, as on the real hardware.
+
+## The Wii U Menu
+
+A Wii U with no disc in it boots the **Wii U Menu**, if you give it one. RetroXR cannot
+supply it: copy your own console's system storage dump (its `mlc01` folder, with the menu
+installed) into `libretro/save/parallel_gx2/Cemu/mlc01/`. Without it, a Wii U with no disc
+says there is no game inserted.
+
+The first boot shows the system agreement. Tap **Agree** on the GamePad's screen; pressing A
+does not do it. After that the Mii plaza is on the TV and the app grid on the GamePad.
+Starting a game from the menu has not been tried yet, so start games from **Spawn** →
+**Games** instead.
+
+## amiibo
+
+The GamePad's NFC touchpoint sits below its D-pad. Hold an amiibo on it and the game reads
+it.
+
+<Steps>
+
+1. **Put amiibo dumps** (`.bin`, the 540- or 572-byte NTAG215 dumps) in `roms/amiibo/`.
+   Subfolders become series in the menu.
+
+2. **Spawn one** from the **amiibo** tile in **Spawn** → **Games**. It arrives as a figure
+   on a small base with its name, or as a card if it sits in a folder named for cards.
+
+3. **Touch it to the GamePad** below the D-pad, when the game asks. A short tick in your
+   hand says it was read. The game writes its save back into the dump.
+
+</Steps>
+
+A game only reacts to an amiibo arriving, so if it asks again later, lift the figure off
+and put it back.
+
+## Toy bases
+
+Skylanders, Disney Infinity and LEGO Dimensions each came with a base the figures stand on,
+and all three are here: the **Portal of Power**, the **Infinity Base** and the **Toy Pad**.
+Spawn one from the Wii U's card and plug its USB lead into one of the console's USB
+sockets.
+
+- **Figures** come from their own shelves in **Spawn** → **Games**: put the dumps in
+  `roms/skylanders/`, `roms/disneyinfinity/` or `roms/legodimensions/`.
+- **Stand a figure on the base** and the game sees it. Take it off and it is gone. A game's
+  changes to a figure are saved back into its dump.
+- **Plug the base in before starting the game.** A base plugged in while a game runs is
+  picked up the next time the console starts.
+
+<Aside type="note" title="Toy bases are new">
+	The bases follow the console's own rules for each spot, but they have not been played
+	with a real Skylanders, Disney Infinity or LEGO Dimensions game yet. If one misbehaves,
+	please [report it](/guide/reference/reporting-bugs/).
+</Aside>
+
+## On Quest
+
+The Wii U core runs on the headset itself. On a Quest 3, Nintendo Land runs at 55 to 62
+frames a second in the room while the room holds its own 72. Heavier games have not been
+measured yet, so expect some to run slower than that. Memory is tight with a Wii U running,
+and the first launch may close other apps to make room.
+
+## Known limits
+
+- **No netplay.** The Wii U core has no save states, which netplay needs.
+- **The GamePad's microphone and camera** are not emulated.
+- **A Wii Remote's speaker** stays silent on a Wii U, since the core has none.
+- **One television at a time.** Wiring HDMI and AV Multi Out to two sets at once shows the
+  picture on the first only.
+- **The front USB ports and SD card slot** are not modeled.

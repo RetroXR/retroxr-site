@@ -4,10 +4,20 @@ description: The Game Boy Camera as a cartridge with a lens you swivel by hand. 
 ---
 
 import { Aside, Steps } from '@astrojs/starlight/components';
+import Turntable from '../../../../components/Turntable.astro';
+import cameraPoster from '../../../../assets/gb/camera_poster.png';
 
 The Game Boy Camera was a cartridge with a ball on top: a lens that swiveled round to
 face you or the world. It is a camera in RetroXR too, and **what it
 photographs is the room you are standing in**, from wherever the lens is pointing.
+
+<Turntable
+	src="/video/gb/camera.mp4"
+	poster={cameraPoster}
+	alt="The Game Boy Camera rotating: a gray cartridge with a red band, and a white ball on top with the lens set in it, which swivels to face forward or back."
+	caption="The Game Boy Camera. Turn the ball by hand to point the lens at the room or at yourself."
+	pack="Game Boy and Game Boy Color"
+/>
 
 ## What you need
 

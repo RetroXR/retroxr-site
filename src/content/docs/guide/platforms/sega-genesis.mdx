@@ -3,6 +3,9 @@ title: Sega Genesis
 description: The Genesis and Mega Drive in RetroXR, the 32X in its cartridge slot, the Sega CD underneath it, and the Tower of Power with all three stacked at once.
 ---
 
+import { Image } from 'astro:assets';
+import hookupRear from '../../../../assets/sega/32x_hookup_rear.png';
+import panel32x from '../../../../assets/sega/32x_panel.png';
 import { Aside } from '@astrojs/starlight/components';
 
 The Genesis, called the Mega Drive outside North America, takes cartridges from your
@@ -29,18 +32,25 @@ art](/guide/connecting/box-art/).
 ## The 32X
 
 The 32X goes into the cartridge slot like a game, and has **a cartridge slot of its own on
-top**. It is the only Sega expansion here that a game cartridge goes *into* rather than
-past. Put a 32X cartridge in that upper slot.
+top**, like [Sonic & Knuckles](#sonic--knuckles). Put a 32X cartridge in that upper
+slot.
 
 A Genesis with a 32X on it is a different machine, and RetroXR switches to **picodrive**,
 which is both halves at once. Take the 32X off and the console goes back to its usual core.
 
 ### Wiring a 32X
 
-The picture goes through the 32X, as it did on the real hardware:
+The picture goes through the 32X, as it did on the real hardware. The 32X mixes its own
+picture over the Genesis's, so it needs the Genesis's picture coming in: **the Video Link
+Cable between the two is required.** Without it, no picture from the Genesis reaches the
+TV.
 
 1. Run Sega's **Video Link Cable** from the Genesis's **A/V OUT** to the 32X's **A/V IN**.
 2. Run the TV's lead from the 32X's **A/V OUT**.
+
+<Image src={hookupRear} alt="The back of a Genesis with a 32X in its cartridge slot. A short Video Link Cable runs from the Genesis's A/V OUT on the back panel up into the 32X's A/V IN, and the A/V lead to the television leaves the 32X's A/V OUT beside it." />
+
+<Image src={panel32x} alt="Close up of the 32X's rear panel with three leads seated in it: the Video Link Cable from the Genesis, the lead to the television, and the power lead." />
 
 A Model 1 Genesis has the older 8-pin A/V OUT, so it takes its own lead and the **32X
 Conversion Cable**.
@@ -79,10 +89,25 @@ it shows a note pointing you here instead. See also [saves](/guide/connecting/sa
 ## Sonic & Knuckles
 
 Spawned from the Genesis card: the **lock-on cartridge**. It goes
-into the cartridge slot (or a 32X's slot) like any game, and has a slot of its own on top.
-Put another Genesis cartridge in that slot to lock it on.
+into the cartridge slot (or a 32X's slot) like any game, and has a slot of its own on top
+under a lid. Put another Genesis cartridge in that slot to lock it on.
 
-It needs two files in genesis_plus_gx's system folder: `sk.bin` **and** `sk2chip.bin`.
+On its own, it plays Sonic & Knuckles. With a cartridge locked on top, the two become one
+game, as they did on the real thing:
+
+| Locked on | What you get |
+| --- | --- |
+| *Sonic the Hedgehog 3* | **Sonic 3 & Knuckles**, the two games joined into one long adventure |
+| *Sonic the Hedgehog 2* | **Knuckles in Sonic 2**, Sonic 2 played as Knuckles |
+| *Sonic the Hedgehog* | **Blue Sphere**, the special-stage game, with its full set of levels |
+| Any other Genesis game | A "No Way?" screen, then a single Blue Sphere stage made from that cartridge |
+
+The console reads the stack when it is switched on, so lock a cartridge on, or take it off,
+with the power off, or switch it off and on again afterward.
+
+It needs two files in genesis_plus_gx's system folder: `sk.bin`, the Sonic & Knuckles
+cartridge itself, **and** `sk2chip.bin`, the extra chip that Knuckles in Sonic 2 reads. See
+[BIOS files](/guide/cores/bios/).
 
 ## The Power Base Converter
 
